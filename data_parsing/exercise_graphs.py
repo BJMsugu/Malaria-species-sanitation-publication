@@ -63,37 +63,96 @@ Kaindoa_data_summary["Month"] = Kaindoa_data_summary["Month"].apply(
 # Plotting a time series graph of An. funestus from Halfan's data
 Fun_halfan = Halfan_data_summary["Biting_rates_Fune"]
 Month_halfan = Halfan_data_summary["Month"]
-plt.plot(Month_halfan, Fun_halfan)
-plt.title("Biting rates of An. funestus from Halfan's data")
+Halfan_Fune_Plot = plt.plot(Month_halfan, Fun_halfan)
+Halfan_Fune_Plot = plt.title("Biting rates of An. funestus from Halfan's data")
 plt.show()
 
 # Plotting a time series graph of An. funestus from Kaindoa's data
 Fun_kaindoa = Kaindoa_data_summary["Biting_rates_Fune"]
 Month_kaindoa = Kaindoa_data_summary["Month"]
-plt.plot(Month_kaindoa, Fun_kaindoa)
-plt.title("Biting rates of An. funestus from Kaindoa's data")
+Kaindoa_Fune_Plot = plt.plot(Month_kaindoa, Fun_kaindoa)
+Kaindoa_Fune_Plot = plt.title("Biting rates of An. funestus from Kaindoa's data")
 plt.show()
 
 # Plotting a time series graph of An. gambiae from Halfan's data
 Gamb_halfan = Halfan_data_summary["Biting_rates_Gamb"]
-plt.plot(Month_halfan, Gamb_halfan)
-plt.title("Biting rates of An. gambiae from Halfan's data")
+Halfan_Gamb_Plot = plt.plot(Month_halfan, Gamb_halfan)
+Halfan_Gamb_Plot = plt.title("Biting rates of An. gambiae from Halfan's data")
 plt.show()
 
 # Plotting a time series graph of An. gambiae from Kaindoa's data
 Gamb_kaindoa = Kaindoa_data_summary["Biting_rates_Gamb"]
-plt.plot(Month_kaindoa, Gamb_kaindoa)
-plt.title("Biting rates of An. gambiae from Kaindoa's data")
+Kaindoa_Gamb_Plot = plt.plot(Month_kaindoa, Gamb_kaindoa)
+Kaindoa_Gamb_Plot = plt.title("Biting rates of An. gambiae from Kaindoa's data")
 plt.show()
 
+# Plotting a time series graph of An. funestus and An. gambiae from Halfan's data in the same plot
+Halfan_FunGamb_Plot = plt.stackplot(Month_halfan, Fun_halfan, Gamb_halfan, labels=["An. funestus", "An. gambiae"])
+Halfan_FunGamb_Plot = plt.title("Biting rates of An. funestus and An. gambiae from Halfan's data")
+Halfan_FunGamb_Plot = plt.legend(loc='upper left')
+plt.show()
+
+# Plotting a time series graph of An. funestus and An. gambiae from Kaindoa's data in the same plot
+Kaindoa_FunGamb_Plot = plt.stackplot(Month_kaindoa, Fun_kaindoa, Gamb_kaindoa, labels=["An. funestus", "An. gambiae"])
+Kaindoa_FunGamb_Plot = plt.title("Biting rates of An. funestus and An. gambiae from Kaindoa's data")
+Kaindoa_FunGamb_Plot = plt.legend(loc='upper left')
+plt.show()
+
+
 # Plotting a time series graph of An. funestus from Kaindoa's and Halfan's data in the same plot
-plt.stackplot(Month_kaindoa, Fun_halfan, Fun_kaindoa, labels=["Halfan's data", "Kaindoa's data"])
-plt.title("Biting rates of An. funestus from both Halfan's and Kaindoa's data")
-plt.legend(loc='upper left')
+HalKai_Fune_Plot = plt.stackplot(Month_kaindoa, Fun_halfan, Fun_kaindoa, labels=["Halfan's data", "Kaindoa's data"])
+HalKai_Fune_Plot = plt.title("Biting rates of An. funestus from both Halfan's and Kaindoa's data")
+HalKai_Fune_Plot = plt.legend(loc='upper left')
 plt.show()
 
 # Plotting a time series graph of An. gambiae from Kaindoa's and Halfan's data in the same plot
-plt.stackplot(Month_kaindoa, Gamb_halfan, Gamb_kaindoa, labels=["Halfan's data", "Kaindoa's data"])
-plt.title("Biting rates of An. gambiae from both Halfan's and Kaindoa's data")
-plt.legend(loc='upper left')
+HalKai_Gamb_Plot = plt.stackplot(Month_kaindoa, Gamb_halfan, Gamb_kaindoa, labels=["Halfan's data", "Kaindoa's data"])
+HalKai_Gamb_Plot = plt.title("Biting rates of An. gambiae from both Halfan's and Kaindoa's data")
+HalKai_Gamb_Plot = plt.legend(loc='upper left')
+plt.show()
+
+
+
+# Plotting a panel of time series graph of An. funestus from Kaindoa's and Halfan's data
+panel_1, Panel_Fun_HalKai = plt.subplots(2)
+panel_1.suptitle("A panel of An. funestus from Kaindoa's and Halfan's data")
+Panel_Fun_HalKai[0].plot(Month_halfan, Fun_halfan)
+Panel_Fun_HalKai[0].set_title("Halfan's data")
+Panel_Fun_HalKai[1].plot(Month_kaindoa, Fun_kaindoa)
+Panel_Fun_HalKai[1].set_title("Kaindoa's data")
+for panel_fun in panel_1.get_axes():
+    panel_fun.label_outer()
+plt.show()
+
+# Plotting a panel of time series graph of An. gambiae from Kaindoa's and Halfan's data
+panel_2, Panel_Gamb_HalKai = plt.subplots(2)
+panel_2.suptitle("A panel of An. gambiae from Kaindoa's and Halfan's data")
+Panel_Gamb_HalKai[0].plot(Month_halfan, Gamb_halfan)
+Panel_Gamb_HalKai[0].set_title("Halfan's data")
+Panel_Gamb_HalKai[1].plot(Month_kaindoa, Gamb_kaindoa)
+Panel_Gamb_HalKai[1].set_title("Kaindoa's data")
+for panel_gamb in panel_2.get_axes():
+    panel_gamb.label_outer()
+plt.show()
+
+# Plotting a panel of time series graph of An. funestus and An. gambiae from Halfan's data
+panel_3, Panel_FuneGamb_Halfan = plt.subplots(2)
+panel_3.suptitle("A panel of An. funestus and An. gambiae from Halfan's data")
+Panel_FuneGamb_Halfan[0].plot(Month_halfan, Fun_halfan)
+Panel_FuneGamb_Halfan[0].set_title("An. funestus")
+Panel_FuneGamb_Halfan[1].plot(Month_halfan, Gamb_halfan)
+Panel_FuneGamb_Halfan[1].set_title("An. gambiae")
+for panel_gamb in panel_3.get_axes():
+    panel_gamb.label_outer()
+plt.show()
+
+# Plotting a panel of time series graph of An. funestus and An. gambiae from Kaindoa's data
+panel_4, Panel_FuneGamb_kaindoa = plt.subplots(2)
+panel_4.suptitle("A panel of An. funestus and An. gambiae from Kaindoa's data")
+Panel_FuneGamb_kaindoa[0].plot(Month_halfan, Fun_halfan)
+Panel_FuneGamb_kaindoa[0].set_title("An. funestus")
+Panel_FuneGamb_kaindoa[1].plot(Month_halfan, Gamb_halfan)
+Panel_FuneGamb_kaindoa[1].set_title("An. gambiae")
+for panel_gamb in panel_4.get_axes():
+    panel_gamb.label_outer()
 plt.show()
