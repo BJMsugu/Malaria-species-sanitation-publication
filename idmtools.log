@@ -1,0 +1,59 @@
+2022-02-23 19:12:30,283.283 D:\Work\Github\malaria-larviciding\venv\lib\site-packages\idmtools\core\platform_factory.py:201 _create_from_block [VERBOSE] (19912,13252) - 
+[BELEGOST]
+2022-02-23 19:12:30,283.283 D:\Work\Github\malaria-larviciding\venv\lib\site-packages\idmtools\core\platform_factory.py:202 _create_from_block [VERBOSE] (19912,13252) - {
+   "endpoint": "https://comps.idmod.org",
+   "environment": "Belegost"
+}
+2022-02-23 19:14:14,811.811 D:\Work\Github\malaria-larviciding\venv\lib\site-packages\idmtools\core\platform_factory.py:201 _create_from_block [VERBOSE] (20736,2776) - 
+[BELEGOST]
+2022-02-23 19:14:14,812.812 D:\Work\Github\malaria-larviciding\venv\lib\site-packages\idmtools\core\platform_factory.py:202 _create_from_block [VERBOSE] (20736,2776) - {
+   "endpoint": "https://comps.idmod.org",
+   "environment": "Belegost"
+}
+2022-02-23 19:14:24,707.707 D:\Work\Github\malaria-larviciding\venv\lib\site-packages\idmtools\core\exceptions.py:90 idmtools_error_handler [ERROR] (20736,2776) - You cannot run an empty experiment
+NoneType: None
+2022-02-23 19:18:19,167.167 D:\Work\Github\malaria-larviciding\venv\lib\site-packages\idmtools\core\platform_factory.py:201 _create_from_block [VERBOSE] (20068,10320) - 
+[BELEGOST]
+2022-02-23 19:18:19,167.167 D:\Work\Github\malaria-larviciding\venv\lib\site-packages\idmtools\core\platform_factory.py:202 _create_from_block [VERBOSE] (20068,10320) - {
+   "endpoint": "https://comps.idmod.org",
+   "environment": "Belegost"
+}
+2022-02-23 19:18:23,964.964 D:\Work\Github\malaria-larviciding\venv\lib\site-packages\idmtools_platform_comps\comps_operations\asset_collection_operations.py:138 platform_create [INFO] (20068,10320) - Uploading 1 files/7.3 MB
+2022-02-23 19:19:03,564.564 D:\Work\Github\malaria-larviciding\venv\lib\site-packages\idmtools_platform_comps\comps_operations\experiment_operations.py:262 post_create [SUCCESS] (20068,10320) - 
+The created experiment can be viewed at https://comps.idmod.org/#explore/Simulations?filters=ExperimentId=31131141-c494-ec11-a9f3-9440c9be2c51
+Simulations are still being created
+
+2022-02-23 19:19:17,593.593 D:\Work\Github\malaria-larviciding\venv\lib\site-packages\idmtools\entities\iplatform.py:760 __wait_until_done_progress_callback [WARNING] (20068,10320) - The Experiment 31131141-c494-ec11-a9f3-9440c9be2c51 has failed simulations. Check Experiment in platform
+2022-02-23 21:35:37,598.598 D:\Work\Github\malaria-larviciding\venv\lib\site-packages\idmtools\core\platform_factory.py:201 _create_from_block [VERBOSE] (444,1612) - 
+[BELEGOST]
+2022-02-23 21:35:37,602.602 D:\Work\Github\malaria-larviciding\venv\lib\site-packages\idmtools\core\platform_factory.py:202 _create_from_block [VERBOSE] (444,1612) - {
+   "endpoint": "https://comps.idmod.org",
+   "environment": "Belegost"
+}
+2022-02-23 21:35:49,511.511 D:\Work\Github\malaria-larviciding\venv\lib\site-packages\idmtools_platform_comps\comps_operations\experiment_operations.py:262 post_create [SUCCESS] (444,1612) - 
+The created experiment can be viewed at https://comps.idmod.org/#explore/Simulations?filters=ExperimentId=acd03a71-d794-ec11-a9f3-9440c9be2c51
+Simulations are still being created
+
+2022-02-23 21:36:32,613.613 D:\Work\Github\malaria-larviciding\venv\lib\site-packages\idmtools\entities\iplatform.py:760 __wait_until_done_progress_callback [WARNING] (444,1612) - The Experiment acd03a71-d794-ec11-a9f3-9440c9be2c51 has failed simulations. Check Experiment in platform
+2022-02-24 19:50:24,636.636 D:\Work\Github\malaria-larviciding\venv\lib\site-packages\idmtools\core\platform_factory.py:201 _create_from_block [VERBOSE] (19644,11092) - 
+[BELEGOST]
+2022-02-24 19:50:24,638.638 D:\Work\Github\malaria-larviciding\venv\lib\site-packages\idmtools\core\platform_factory.py:202 _create_from_block [VERBOSE] (19644,11092) - {
+   "endpoint": "https://comps.idmod.org",
+   "environment": "Belegost"
+}
+2022-02-24 19:51:34,904.904 D:\Work\Github\malaria-larviciding\venv\lib\site-packages\idmtools\core\platform_factory.py:201 _create_from_block [VERBOSE] (22668,10208) - 
+[BELEGOST]
+2022-02-24 19:51:34,906.906 D:\Work\Github\malaria-larviciding\venv\lib\site-packages\idmtools\core\platform_factory.py:202 _create_from_block [VERBOSE] (22668,10208) - {
+   "endpoint": "https://comps.idmod.org",
+   "environment": "Belegost"
+}
+2022-02-24 19:52:16,561.561 D:\Work\Github\malaria-larviciding\venv\lib\site-packages\idmtools\core\exceptions.py:90 idmtools_error_handler [ERROR] (22668,10208) - 
+NoneType: None
+2022-02-24 19:52:21,230.230 D:\Work\Github\malaria-larviciding\venv\lib\site-packages\idmtools\core\platform_factory.py:201 _create_from_block [VERBOSE] (6964,18996) - 
+[BELEGOST]
+2022-02-24 19:52:21,230.230 D:\Work\Github\malaria-larviciding\venv\lib\site-packages\idmtools\core\platform_factory.py:202 _create_from_block [VERBOSE] (6964,18996) - {
+   "endpoint": "https://comps.idmod.org",
+   "environment": "Belegost"
+}
+2022-02-24 19:56:05,876.876 D:\Work\Github\malaria-larviciding\venv\lib\site-packages\idmtools\core\exceptions.py:90 idmtools_error_handler [ERROR] (6964,18996) - User canceled attempt to get security credentials.
+NoneType: None
