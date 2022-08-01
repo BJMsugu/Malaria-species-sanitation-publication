@@ -6,16 +6,12 @@ import matplotlib.pyplot as plt
 import calendar
 from datetime import datetime
 
-
-
-
 # first import the given dataset
 Halfan_data = pd.read_csv('Halfan_Dataset.csv')  # importing dataset
 Kaindoa_data = pd.read_csv('Kaindoa_Dataset.csv')  # importing dataset
 Kaindoa_data_aggreg = pd.read_csv('Kaindoa_Dataset aggreagates.csv')  # importing dataset
 
 Kaindoa_data.drop(Kaindoa_data[(Kaindoa_data['method'] == "resting catches with  backpack aspirator")].index, inplace=True)
-
 
 # Extracting and summarizing Kaindoa's dataset to get monthly biting rates for two vectors
 Kaindoa_data_sum = Kaindoa_data.groupby(['Month', 'villagename']).mean()[['gambiaeunfed', 'funestusunfed']]  # Get monthly biting rates
@@ -135,36 +131,36 @@ Kaindoa_Fune_Plot = plt.title("Biting rates of An. funestus from Kaindoa's data"
 plt.savefig("Biting rates of An. funestus from Kaindoa's data.png", dpi=300)
 plt.show()
 
-# Plotting a time series graph of An. gambiae from Halfan's data
+# Plotting a time series graph of An. arabiensis from Halfan's data
 Gamb_halfan = Halfan_data_summary_3["Biting_rates_Gamb_month"]
 Halfan_Gamb_Plot = plt.plot(Month_halfan, Gamb_halfan)
 Halfan_Gamb_Plot = plt.ylabel("Number of mosquitoes per trap per month")
-Halfan_Gamb_Plot = plt.title("Biting rates of An. gambiae from Halfan's data")
-plt.savefig("Biting rates of An. gambiae from Halfan's data.png", dpi=300)
+Halfan_Gamb_Plot = plt.title("Biting rates of An. arabiensis from Halfan's data")
+plt.savefig("Biting rates of An. arabiensis from Halfan's data.png", dpi=300)
 plt.show()
 
-# Plotting a time series graph of An. gambiae from Kaindoa's data
+# Plotting a time series graph of An. arabiensis from Kaindoa's data
 Gamb_kaindoa = Kaindoa_data_summary_3["Biting_rates_Gamb_month"]
 Kaindoa_Gamb_Plot = plt.plot(Month_kaindoa, Gamb_kaindoa)
 Kaindoa_Gamb_Plot = plt.ylabel("Number of mosquitoes per trap per month")
-Kaindoa_Gamb_Plot = plt.title("Biting rates of An. gambiae from Kaindoa's data")
-plt.savefig("Biting rates of An. gambiae from Kaindoa's data.png", dpi=300)
+Kaindoa_Gamb_Plot = plt.title("Biting rates of An. arabiensis from Kaindoa's data")
+plt.savefig("Biting rates of An. arabiensis from Kaindoa's data.png", dpi=300)
 plt.show()
 
-# Plotting a time series graph of An. funestus and An. gambiae from Halfan's data in the same plot
-Halfan_FunGamb_Plot = plt.stackplot(Month_halfan, Fun_halfan, Gamb_halfan, labels=["An. funestus", "An. gambiae"])
-Halfan_FunGamb_Plot = plt.title("Biting rates of An. funestus and An. gambiae from Halfan's data")
+# Plotting a time series graph of An. funestus and An. arabiensis from Halfan's data in the same plot
+Halfan_FunGamb_Plot = plt.stackplot(Month_halfan, Fun_halfan, Gamb_halfan, labels=["An. funestus", "An. arabiensis"])
+Halfan_FunGamb_Plot = plt.title("Biting rates of An. funestus and An. arabiensis from Halfan's data")
 Halfan_FunGamb_Plot = plt.ylabel("Number of mosquitoes per trap per month")
 Halfan_FunGamb_Plot = plt.legend(loc='upper left')
-plt.savefig("Biting rates of An. funestus and An. gambiae from Halfan's data.png", dpi=300)
+plt.savefig("Biting rates of An. funestus and An. arabiensis from Halfan's data.png", dpi=300)
 plt.show()
 
-# Plotting a time series graph of An. funestus and An. gambiae from Kaindoa's data in the same plot
-Kaindoa_FunGamb_Plot = plt.stackplot(Month_kaindoa, Fun_kaindoa, Gamb_kaindoa, labels=["An. funestus", "An. gambiae"])
-Kaindoa_FunGamb_Plot = plt.title("Biting rates of An. funestus and An. gambiae from Kaindoa's data")
+# Plotting a time series graph of An. funestus and An. arabiensis from Kaindoa's data in the same plot
+Kaindoa_FunGamb_Plot = plt.stackplot(Month_kaindoa, Fun_kaindoa, Gamb_kaindoa, labels=["An. funestus", "An. arabiensis"])
+Kaindoa_FunGamb_Plot = plt.title("Biting rates of An. funestus and An. arabiensis from Kaindoa's data")
 Kaindoa_FunGamb_Plot = plt.ylabel("Number of mosquitoes per trap per month")
 Kaindoa_FunGamb_Plot = plt.legend(loc='upper left')
-plt.savefig("Biting rates of An. funestus and An. gambiae from Kaindoa's data.png", dpi=300)
+plt.savefig("Biting rates of An. funestus and An. arabiensis from Kaindoa's data.png", dpi=300)
 plt.show()
 
 
@@ -176,12 +172,12 @@ HalKai_Fune_Plot = plt.legend(loc='upper left')
 plt.savefig("Biting rates of An. funestus from both Halfan's and Kaindoa's data.png", dpi=300)
 plt.show()
 
-# Plotting a time series graph of An. gambiae from Kaindoa's and Halfan's data in the same plot
+# Plotting a time series graph of An. arabiensis from Kaindoa's and Halfan's data in the same plot
 HalKai_Gamb_Plot = plt.stackplot(Month_kaindoa, Gamb_halfan, Gamb_kaindoa, labels=["Halfan's data", "Kaindoa's data"])
-HalKai_Gamb_Plot = plt.title("Biting rates of An. gambiae from both Halfan's and Kaindoa's data")
+HalKai_Gamb_Plot = plt.title("Biting rates of An. arabiensis from both Halfan's and Kaindoa's data")
 HalKai_Gamb_Plot = plt.ylabel("Number of mosquitoes per trap per month")
 HalKai_Gamb_Plot = plt.legend(loc='upper left')
-plt.savefig("Biting rates of An. gambiae from both Halfan's and Kaindoa's data.png", dpi=300)
+plt.savefig("Biting rates of An. arabiensis from both Halfan's and Kaindoa's data.png", dpi=300)
 plt.show()
 
 
@@ -198,9 +194,9 @@ for panel_fun in panel_1.get_axes():
 Panel_Fun_HalKai = panel_1.supylabel("Number of mosquitoes per trap per month")
 plt.show()
 
-# Plotting a panel of time series graph of An. gambiae from Kaindoa's and Halfan's data
+# Plotting a panel of time series graph of An. arabiensis from Kaindoa's and Halfan's data
 panel_2, Panel_Gamb_HalKai = plt.subplots(2)
-panel_2.suptitle("A panel of An. gambiae from Kaindoa's and Halfan's data")
+panel_2.suptitle("A panel of An. arabiensis from Kaindoa's and Halfan's data")
 Panel_Gamb_HalKai[0].plot(Month_halfan, Gamb_halfan)
 Panel_Gamb_HalKai[0].set_title("Halfan's data")
 Panel_Gamb_HalKai[1].plot(Month_kaindoa, Gamb_kaindoa)
@@ -210,25 +206,25 @@ for panel_gamb in panel_2.get_axes():
 Panel_Gamb_HalKai = panel_2.supylabel("Number of mosquitoes per trap per month")
 plt.show()
 
-# Plotting a panel of time series graph of An. funestus and An. gambiae from Halfan's data
+# Plotting a panel of time series graph of An. funestus and An. arabiensis from Halfan's data
 panel_3, Panel_FuneGamb_Halfan = plt.subplots(2)
-panel_3.suptitle("A panel of An. funestus and An. gambiae from Halfan's data")
+panel_3.suptitle("A panel of An. funestus and An. arabiensis from Halfan's data")
 Panel_FuneGamb_Halfan[0].plot(Month_halfan, Fun_halfan)
 Panel_FuneGamb_Halfan[0].set_title("An. funestus")
 Panel_FuneGamb_Halfan[1].plot(Month_halfan, Gamb_halfan)
-Panel_FuneGamb_Halfan[1].set_title("An. gambiae")
+Panel_FuneGamb_Halfan[1].set_title("An. arabiensis")
 for panel_gamb in panel_3.get_axes():
     panel_gamb.label_outer()
 Panel_FuneGamb_Halfan = panel_3.supylabel("Number of mosquitoes per trap per month")
 plt.show()
 
-# Plotting a panel of time series graph of An. funestus and An. gambiae from Kaindoa's data
+# Plotting a panel of time series graph of An. funestus and An. arabiensis from Kaindoa's data
 panel_4, Panel_FuneGamb_kaindoa = plt.subplots(2)
-panel_4.suptitle("A panel of An. funestus and An. gambiae from Kaindoa's data")
+panel_4.suptitle("A panel of An. funestus and An. arabiensis from Kaindoa's data")
 Panel_FuneGamb_kaindoa[0].plot(Month_kaindoa, Fun_halfan)
 Panel_FuneGamb_kaindoa[0].set_title("An. funestus")
 Panel_FuneGamb_kaindoa[1].plot(Month_kaindoa, Gamb_halfan)
-Panel_FuneGamb_kaindoa[1].set_title("An. gambiae")
+Panel_FuneGamb_kaindoa[1].set_title("An. arabiensis")
 for panel_gamb in panel_4.get_axes():
     panel_gamb.label_outer()
 Panel_FuneGamb_kaindoa = panel_4.supylabel("Number of mosquitoes per trap per month")
@@ -278,11 +274,11 @@ plt.savefig('An. funestus per village.png', dpi=300)
 plt.show()
 
 
-#Ploting the panels of An. gambiae for both Halfan and Kaindoa data per village
+#Ploting the panels of An. arabiensis for both Halfan and Kaindoa data per village
 panel_gam, Panel_gam_vil = plt.subplots(3,1)
 Panel_gam_vil[0].plot('Month', 'Biting_rates_Gamb', data=Kaindoa_mav, marker='o', color="orange", alpha=0.4,
                       label="Kaindoa's data")
-panel_gam.suptitle("A panel of An. gambiae from Kaindoa's and Halfan's data")
+panel_gam.suptitle("A panel of An. arabiensis from Kaindoa's and Halfan's data")
 Panel_gam_vil[0].plot('Month', 'Biting_rates_Gamb', data=Halfan_mav, marker='o', alpha=0.4,
                       label="Halfan's data")
 Panel_gam_vil[0].set_title("Mavimba", fontsize=6, y=1.0, x=0.5, pad=-10)
@@ -311,6 +307,40 @@ for panel_gamb in panel_gam.get_axes():
     panel_gamb.label_outer()
 panel_gam.supylabel('Number of mosquitoes per trap per night', fontsize=7)
 
-plt.savefig('An. gambiae per village.png', dpi=300)
+plt.savefig('An. arabiensis per village.png', dpi=300)
 plt.show()
 
+
+#Ploting the HBR, SR and EIR of An. funestus and An. arabiensis
+panel_sporo_EIR, Panel_fun_gam_spor_EIR = plt.subplots(3,1)
+Panel_fun_gam_spor_EIR[0].plot('Month', 'Sporozoite_Fune', data=Kaindoa_data_aggreg, marker='o', color="orange", alpha=0.4,
+                      label="An. funestus")
+Panel_fun_gam_spor_EIR[0].plot('Month', 'Sporozoite_Gamb', data=Kaindoa_data_aggreg, marker='o', alpha=0.4,
+                      label="An. arabiensis")
+Panel_fun_gam_spor_EIR[0].set_title("Sporozoite proportions", fontsize=6, y=1.0, x=0.5, pad=-10)
+Panel_fun_gam_spor_EIR[0].tick_params(axis="y", labelsize=7)
+
+Panel_fun_gam_spor_EIR[1].plot('Month', 'EIR_Fune_month', data=Kaindoa_data_aggreg, marker='o', color="orange", alpha=0.4,
+                      label="An. funestus")
+Panel_fun_gam_spor_EIR[1].plot('Month', 'EIR_Gambe_month', data=Kaindoa_data_aggreg, marker='o', alpha=0.4,
+                      label="An. arabiensis")
+Panel_fun_gam_spor_EIR[1].set_title("Entomological inoculation rate", fontsize=6, y=1.0, x=0.5, pad=-10)
+Panel_fun_gam_spor_EIR[1].tick_params(axis="y", labelsize=7)
+
+Panel_fun_gam_spor_EIR[2].plot('Month', 'Biting_rates_Fune_month', data=Kaindoa_data_aggreg, marker='o', color="orange", alpha=0.4,
+                      label="An. funestus")
+Panel_fun_gam_spor_EIR[2].plot('Month', 'Biting_rates_Gambe_month', data=Kaindoa_data_aggreg, marker='o', alpha=0.4,
+                      label="An. arabiensis")
+plt.legend(loc="upper right")
+Panel_fun_gam_spor_EIR[2].set_title("Human biting rate", fontsize=6, y=1.0, x=0.5, pad=-10)
+Panel_fun_gam_spor_EIR[2].tick_params(axis="x", labelsize=7, rotation = 45)
+Panel_fun_gam_spor_EIR[2].tick_params(axis="y", labelsize=7)
+Panel_fun_gam_spor_EIR[2].tick_params(axis="x", labelsize=7, rotation = 45)
+Panel_fun_gam_spor_EIR[2].tick_params(axis="y", labelsize=7)
+
+for this_EIR_sporo_panel in panel_sporo_EIR.get_axes():
+    this_EIR_sporo_panel.label_outer()
+panel_sporo_EIR.suptitle("HBR, SR, EIR of An. funestus and An. arabiensis from Kaindoa's data")
+
+plt.savefig("HBR, SR, EIR of An. funestus and An. arabiensis from Kaindoa's data.png", dpi=300)
+plt.show()
