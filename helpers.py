@@ -1,0 +1,178 @@
+import os
+import numpy as np
+import pandas as pd
+import datetime
+from functools import partial
+import manifest as manifest
+
+import emod_api.demographics.Demographics as Demographics
+
+from emodpy_malaria import malaria_config as malconf
+from emodpy_malaria import vector_config as vecconf
+from emodpy_malaria.interventions.treatment_seeking import add_treatment_seeking
+from emodpy_malaria.interventions.larvicide import add_larvicide
+
+import emod_api.campaign as camp
+
+
+def sweep_sim_random_seed(simulation, value):
+    simulation.task.config.parameters.Run_Number = value
+    return {"Run_Number": value}
+
+
+def sweep_sim_larval_capacity(simulation, species, value):
+
+    for j, s in enumerate(species):
+        for i, vsp in enumerate(simulation.task.config.parameters.Vector_Species_Params):
+            if vsp['Name'] == s:
+                simulation.task.config.parameters.Vector_Species_Params[i].Habitats[0]['Max_Larval_Capacity'] \
+                    = pow(10, value[j])
+
+    # return {f"Larval_Capacity_{species}": value}
+    return None
+
+
+def update_serialize(simulation, larval_multiplier, species, serialization=0, sim_duration=40 * 365,
+                     serialized_population_path_df=None):
+    if serialization:
+        simulation.task.config.parameters.Simulation_Duration = sim_duration
+        simulation.task.config.parameters.Serialization_Time_Steps = [sim_duration]
+        simulation.task.config.parameters.Serialized_Population_Reading_Type = 'NONE'
+        simulation.task.config.parameters.Serialized_Population_Writing_Type = 'TIMESTEP'
+        sweep_sim_larval_capacity(simulation, species, value=larval_multiplier)
+
+    else:
+        serialized_population_path = serialized_population_path_df[
+            (serialized_population_path_df['Larval_Capacity_'+species[0]] == larval_multiplier[0])
+        & (serialized_population_path_df['Larval_Capacity_'+species[1]] == larval_multiplier[1])]['Outpath'].values[0]
+        simulation.task.config.parameters.Simulation_Duration = sim_duration
+        simulation.task.config.parameters.Serialization_Mask_Node_Read = 0
+        simulation.task.config.parameters.Serialization_Mask_Node_Write = 0
+        simulation.task.config.parameters.Serialized_Population_Path = os.path.join(serialized_population_path,
+                                                                                    'output')
+
+        simulation.task.config.parameters.Serialized_Population_Reading_Type = 'READ'
+        simulation.task.config.parameters.Serialized_Population_Writing_Type = 'NONE'
+        simulation.task.config.parameters.Serialized_Population_Filenames = ['state-14600.dtk']
+        sweep_sim_larval_capacity(simulation, species, value=larval_multiplier)
+
+    lh_dict = dict(zip([f'Larval_Capacity_{s}' for s in species], larval_multiplier))
+    return_dict = {"Serialization": serialization}
+    return_dict.update(lh_dict)
+
+    return return_dict
+
+
+def update_camp_type(simulation, larv_params, serialize=0, sim_duration=40 * 365):
+    # simulation.task.config.parameters.Run_Number = value
+    build_camp_partial = partial(build_camp, serialize=serialize, sim_duration=sim_duration, baseline=larv_params)
+    simulation.task.create_campaign_from_callback(build_camp_partial)
+
+    return {"Baseline": larv_params[0], 'Start_Day': larv_params[1], 'Coverage': larv_params[2], 'Decay': larv_params[3]}
+
+
+def build_camp(baseline, serialize=0, sim_duration=40 * 365):
+    """
+    Build a campaign input file for the DTK using emod_api.
+    Right now this function creates the file and returns the filename. If calling code just needs an asset that's fine.
+    """
+
+    # This isn't desirable. Need to think about right way to provide schema (once)
+    camp.set_schema(manifest.schema_file)
+
+    if not serialize:
+        add_treatment_seeking(camp, targets=[{"trigger": "NewClinicalCase", "coverage": 0.8, "agemin": 15,
+                                              "agemax": 70, "seek": 0.4, "rate": 0.3},
+                                             {"trigger": "NewSevereCase", "coverage": 0.8, "seek": 0.6, "rate": 0.5}],
+                              drug=['Artemether', 'Lumefantrine'],
+                              start_day=0,
+                              broadcast_event_name='Received_Treatment'
+                              )
+
+        if not baseline[0]:
+            for i in range(int(np.ceil(90/baseline[3]))):
+                add_larvicide(camp, start_day=baseline[1]+i*baseline[3], spray_coverage=baseline[2],
+                              box_duration=baseline[3], decay_time_constant=0)
+
+    else:
+        add_treatment_seeking(camp, targets=[{"trigger": "NewClinicalCase", "coverage": 0.8, "agemin": 15,
+                                              "agemax": 70, "seek": 0.4, "rate": 0.3},
+                                             {"trigger": "NewSevereCase", "coverage": 0.8, "seek": 0.6, "rate": 0.5}],
+                              drug=['Artemether', 'Lumefantrine'],
+                              start_day=sim_duration - 10 * 365,
+                              broadcast_event_name='Received_Treatment'
+                              )
+    return camp
+
+
+def build_demog():
+    """
+    Build a demographics input file for the DTK using emod_api.
+    Right now this function creates the file and returns the filename. If calling code just needs an asset that's fine.
+    Also right now this function takes care of the config updates that are required as a result of specific demog settings. We do NOT want the emodpy-disease developers to have to know that. It needs to be done automatically in emod-api as much as possible.
+    TBD: Pass the config (or a 'pointer' thereto) to the demog functions or to the demog class/module.
+
+    """
+    demog = Demographics.from_file(
+        "/Users/pselvaraj/Github/emodpy-microsporidia/input_files/single_node_demographics.json")
+
+    return demog
+
+
+def set_param_fn(config):
+    """
+    This function is a callback that is passed to emod-api.config to set parameters The Right Way.
+    """
+    config = malconf.set_team_defaults(config, manifest)
+
+    config.parameters.Base_Rainfall = 150
+    config.parameters.Climate_Model = "CLIMATE_CONSTANT"
+    config.parameters.Enable_Disease_Mortality = 0
+    config.parameters.Enable_Vector_Species_Report = 0
+    config.parameters.Enable_Initial_Prevalence = 1
+    config.parameters.Enable_Vector_Aging = 1
+    config.parameters.Enable_Natural_Mortality = 1
+    config.parameters.Demographics_Filenames = ['single_node_demographics.json']
+
+    df = get_ento_values()
+
+    vecconf.add_species(config, manifest, species_to_select=["funestus"])
+    values = list(df['funestus'])
+    vecconf.set_species_param(config, species='funestus', parameter="Habitats",
+                              value=[vecconf.configure_linear_spline(manifest, max_larval_capacity=pow(10, 8),
+                                                                     capacity_distribution_number_of_years=1,
+                                                                     capacity_distribution_over_time={
+                                                                         "Times": [0.0, 30.417, 60.833, 91.25,
+                                                                                   121.667, 152.083,
+                                                                                   182.5, 212.917, 243.333,
+                                                                                   273.75, 304.167, 334.583],
+                                                                         "Values": values})],
+                              overwrite=True)
+
+    vecconf.add_species(config, manifest, species_to_select=["arabiensis"])
+    values = list(df['gambiae'])
+    vecconf.set_species_param(config, species='arabiensis', parameter="Habitats",
+                              value=[vecconf.configure_linear_spline(manifest, max_larval_capacity=pow(10, 8),
+                                                                     capacity_distribution_number_of_years=1,
+                                                                     capacity_distribution_over_time={
+                                                                         "Times": [0.0, 30.417, 60.833, 91.25,
+                                                                                   121.667, 152.083,
+                                                                                   182.5, 212.917, 243.333,
+                                                                                   273.75, 304.167, 334.583],
+                                                                         "Values": values})],
+                              overwrite=True)
+
+    return config
+
+
+def get_ento_values():
+
+    file = '/Users/pselvaraj/Github/malaria-larviciding/data_parsing/Kaindoa_Dataset aggreagates.csv'
+
+    df = pd.read_csv(file)
+    df = df[['Month', 'Fune_collected', 'Gamb_collected']]
+    df.rename(columns={'Fune_collected': 'funestus', 'Gamb_collected': 'gambiae'}, inplace=True)
+    df['funestus'] = df['funestus'] / sum(df['funestus'])
+    df['gambiae'] = df['gambiae'] / sum(df['gambiae'])
+
+    return df
