@@ -69,7 +69,7 @@ def general_sim(serialization=0, serialized_exp_id=None):
     builder = ArmSimulationBuilder()
 
     # Add asset
-    task.common_assets.add_asset("/Users/pselvaraj/Github/testing/emodpy-vector_genetics/download/schema.json")
+    task.common_assets.add_asset("/Volumes/My_Space/Work/Github/malaria-larviciding/download/schema.json")
 
     if serialized_exp_id:
         # Seriaization dataframe
@@ -80,7 +80,7 @@ def general_sim(serialization=0, serialized_exp_id=None):
         arm = SweepArm(type=ArmType.cross)
 
         # Sweep funestus and arabiensis larval capacity
-        funestus = [9.5]
+        funestus = [9.8]
         arabiensis = [8.5]
         lh_prod = list(product(funestus, arabiensis))
         species = ['funestus', 'arabiensis']
@@ -114,7 +114,7 @@ def general_sim(serialization=0, serialized_exp_id=None):
         add_report_vector_stats(task, manifest, species_list=["funestus"], include_gestation=0)
 
         # ReportInterventionPopAvg
-        add_report_intervention_pop_avg(task, manifest, must_have_intervention='Larvicides')
+        # add_report_intervention_pop_avg(task, manifest, must_have_intervention='Larvicides')
 
 
     else:
@@ -122,8 +122,8 @@ def general_sim(serialization=0, serialized_exp_id=None):
         arm = SweepArm(type=ArmType.cross)
 
         # Sweep funestus and arabiensis larval capacity
-        funestus = [9, 9.5]
-        arabiensis = [8, 8.5]
+        funestus = [9.6, 9.7,9.8]
+        arabiensis = [8.4, 8.5, 8.6]
         lh_prod = list(product(funestus, arabiensis))
         species = ['funestus', 'arabiensis']
         func = partial(update_serialize, species=species, serialization=serialization, sim_duration=40 * 365,
@@ -134,8 +134,13 @@ def general_sim(serialization=0, serialized_exp_id=None):
         arm.add_sweep_definition(sweep_sim_random_seed, [0])
 
         # Sweep campaign
+        baseline = [True]
+        start_times = [0]
+        coverages = [0]
+        decay = [7]
+        larv_params = list(product(baseline, start_times, coverages, decay))
         func = partial(update_camp_type, serialize=serialization, sim_duration=40 * 365)
-        arm.add_sweep_definition(func, [1])
+        arm.add_sweep_definition(func, larv_params)
 
         builder.add_arm(arm)
         exp_name = params.exp_name + '_serialization'
@@ -169,7 +174,7 @@ if __name__ == "__main__":
     # print("...done.")
 
     serialization = 0
-    serialization_experiment_id = 'de709df4-754b-ed11-a9fd-b88303911bc1' # Enter experiment ID here
+    serialization_experiment_id = '3defd3ac-375e-ed11-a9ff-b88303911bc1' # Enter experiment ID here
     # serialization = 1
     # serialization_experiment_id = None
     general_sim(serialization=serialization, serialized_exp_id=serialization_experiment_id)

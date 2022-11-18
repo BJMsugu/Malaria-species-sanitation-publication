@@ -65,13 +65,13 @@ def update_serialize(simulation, larval_multiplier, species, serialization=0, si
 
 def update_camp_type(simulation, larv_params, serialize=0, sim_duration=40 * 365):
     # simulation.task.config.parameters.Run_Number = value
-    build_camp_partial = partial(build_camp, serialize=serialize, sim_duration=sim_duration, baseline=larv_params)
+    build_camp_partial = partial(build_camp, serialize=serialize, sim_duration=sim_duration, larv_params=larv_params)
     simulation.task.create_campaign_from_callback(build_camp_partial)
 
     return {"Baseline": larv_params[0], 'Start_Day': larv_params[1], 'Coverage': larv_params[2], 'Decay': larv_params[3]}
 
 
-def build_camp(baseline, serialize=0, sim_duration=40 * 365):
+def build_camp(larv_params, serialize=0, sim_duration=40 * 365):
     """
     Build a campaign input file for the DTK using emod_api.
     Right now this function creates the file and returns the filename. If calling code just needs an asset that's fine.
@@ -89,10 +89,10 @@ def build_camp(baseline, serialize=0, sim_duration=40 * 365):
                               broadcast_event_name='Received_Treatment'
                               )
 
-        if not baseline[0]:
-            for i in range(int(np.ceil(90/baseline[3]))):
-                add_larvicide(camp, start_day=baseline[1]+i*baseline[3], spray_coverage=baseline[2],
-                              box_duration=baseline[3], decay_time_constant=0)
+        if not larv_params[0]:
+            for i in range(int(np.ceil(90/larv_params[3]))):
+                add_larvicide(camp, start_day=larv_params[1]+i*larv_params[3], spray_coverage=larv_params[2],
+                              box_duration=0, decay_time_constant=larv_params[3], killing_effect=.98)
 
     else:
         add_treatment_seeking(camp, targets=[{"trigger": "NewClinicalCase", "coverage": 0.8, "agemin": 15,
@@ -114,7 +114,7 @@ def build_demog():
 
     """
     demog = Demographics.from_file(
-        "/Users/pselvaraj/Github/emodpy-microsporidia/input_files/single_node_demographics.json")
+        "/Volumes/My_Space/Work/Github/malaria-larviciding/input_files/single_node_demographics.json")
 
     return demog
 
@@ -167,7 +167,7 @@ def set_param_fn(config):
 
 def get_ento_values():
 
-    file = '/Users/pselvaraj/Github/malaria-larviciding/data_parsing/Kaindoa_Dataset aggreagates.csv'
+    file = '/Volumes/My_Space/Work/Github/malaria-larviciding/data_parsing/Kaindoa_Dataset aggreagates.csv'
 
     df = pd.read_csv(file)
     df = df[['Month', 'Fune_collected', 'Gamb_collected']]

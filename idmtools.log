@@ -57,3 +57,87 @@ NoneType: None
 }
 2022-02-24 19:56:05,876.876 D:\Work\Github\malaria-larviciding\venv\lib\site-packages\idmtools\core\exceptions.py:90 idmtools_error_handler [ERROR] (6964,18996) - User canceled attempt to get security credentials.
 NoneType: None
+2022-11-07 10:31:30,421.421 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools/core/platform_factory.py:201 _create_from_block [VERBOSE] (38789,8666903232) - 
+[CALCULON]
+2022-11-07 10:31:30,422.422 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools/core/platform_factory.py:202 _create_from_block [VERBOSE] (38789,8666903232) - {
+   "endpoint": "https://comps.idmod.org",
+   "environment": "Calculon"
+}
+2022-11-07 10:32:24,210.210 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools/core/platform_factory.py:201 _create_from_block [VERBOSE] (38832,8634143424) - 
+[CALCULON]
+2022-11-07 10:32:24,210.210 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools/core/platform_factory.py:202 _create_from_block [VERBOSE] (38832,8634143424) - {
+   "endpoint": "https://comps.idmod.org",
+   "environment": "Calculon"
+}
+2022-11-07 10:32:40,690.690 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools_platform_comps/comps_operations/workflow_item_operations.py:133 platform_run_item [INFO] (38832,8634143424) - 
+The running WorkItem can be viewed at https://comps.idmod.org/#explore/WorkItems?filters=Id=7d9a038f-ca5e-ed11-a9ff-b88303911bc1
+
+2022-11-07 10:39:40,861.861 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools/core/platform_factory.py:201 _create_from_block [VERBOSE] (39058,8597263040) - 
+[CALCULON]
+2022-11-07 10:39:40,862.862 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools/core/platform_factory.py:202 _create_from_block [VERBOSE] (39058,8597263040) - {
+   "endpoint": "https://comps.idmod.org",
+   "environment": "Calculon"
+}
+2022-11-07 10:39:41,839.839 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools_platform_comps/comps_operations/workflow_item_operations.py:133 platform_run_item [INFO] (39058,8597263040) - 
+The running WorkItem can be viewed at https://comps.idmod.org/#explore/WorkItems?filters=Id=7a22178a-cb5e-ed11-a9ff-b88303911bc1
+
+2022-11-07 10:42:56,174.174 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools/core/platform_factory.py:201 _create_from_block [VERBOSE] (39210,8663233216) - 
+[CALCULON]
+2022-11-07 10:42:56,174.174 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools/core/platform_factory.py:202 _create_from_block [VERBOSE] (39210,8663233216) - {
+   "endpoint": "https://comps.idmod.org",
+   "environment": "Calculon"
+}
+2022-11-07 10:42:57,404.404 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools_platform_comps/comps_operations/workflow_item_operations.py:133 platform_run_item [INFO] (39210,8663233216) - 
+The running WorkItem can be viewed at https://comps.idmod.org/#explore/WorkItems?filters=Id=837c7cfe-cb5e-ed11-a9ff-b88303911bc1
+
+2022-11-17 19:17:11,039.39 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools/core/platform_factory.py:201 _create_from_block [VERBOSE] (36900,8626754240) - 
+[BELEGOST]
+2022-11-17 19:17:11,039.39 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools/core/platform_factory.py:202 _create_from_block [VERBOSE] (36900,8626754240) - {
+   "endpoint": "https://comps.idmod.org",
+   "environment": "Belegost"
+}
+2022-11-17 19:18:37,980.980 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools/core/platform_factory.py:201 _create_from_block [VERBOSE] (36915,8630706880) - 
+[BELEGOST]
+2022-11-17 19:18:37,980.980 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools/core/platform_factory.py:202 _create_from_block [VERBOSE] (36915,8630706880) - {
+   "endpoint": "https://comps.idmod.org",
+   "environment": "Belegost"
+}
+2022-11-17 19:19:28,963.963 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools/core/platform_factory.py:201 _create_from_block [VERBOSE] (36927,8639341248) - 
+[CALCULON]
+2022-11-17 19:19:28,964.964 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools/core/platform_factory.py:202 _create_from_block [VERBOSE] (36927,8639341248) - {
+   "endpoint": "https://comps.idmod.org",
+   "environment": "Calculon"
+}
+2022-11-17 19:21:11,572.572 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools/core/platform_factory.py:201 _create_from_block [VERBOSE] (36943,8594301632) - 
+[CALCULON]
+2022-11-17 19:21:11,572.572 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools/core/platform_factory.py:202 _create_from_block [VERBOSE] (36943,8594301632) - {
+   "endpoint": "https://comps.idmod.org",
+   "environment": "Calculon"
+}
+2022-11-17 19:22:59,386.386 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools/core/platform_factory.py:201 _create_from_block [VERBOSE] (36971,8637244096) - 
+[BELEGOST]
+2022-11-17 19:22:59,386.386 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools/core/platform_factory.py:202 _create_from_block [VERBOSE] (36971,8637244096) - {
+   "endpoint": "https://comps.idmod.org",
+   "environment": "Belegost"
+}
+2022-11-17 19:29:47,175.175 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools/core/platform_factory.py:201 _create_from_block [VERBOSE] (37061,8671879872) - 
+[CALCULON]
+2022-11-17 19:29:47,175.175 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools/core/platform_factory.py:202 _create_from_block [VERBOSE] (37061,8671879872) - {
+   "endpoint": "https://comps.idmod.org",
+   "environment": "Calculon"
+}
+2022-11-17 19:30:13,765.765 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools/core/platform_factory.py:201 _create_from_block [VERBOSE] (37078,8634254016) - 
+[BELEGOST]
+2022-11-17 19:30:13,766.766 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools/core/platform_factory.py:202 _create_from_block [VERBOSE] (37078,8634254016) - {
+   "endpoint": "https://comps.idmod.org",
+   "environment": "Belegost"
+}
+2022-11-17 19:32:21,550.550 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools/core/platform_factory.py:201 _create_from_block [VERBOSE] (37103,8662479552) - 
+[BELEGOST]
+2022-11-17 19:32:21,551.551 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools/core/platform_factory.py:202 _create_from_block [VERBOSE] (37103,8662479552) - {
+   "endpoint": "https://comps.idmod.org",
+   "environment": "Belegost"
+}
+2022-11-17 19:40:41,321.321 /Volumes/My_Space/Work/Github/malaria-larviciding/venv/lib/python3.9/site-packages/idmtools_platform_comps/comps_operations/workflow_item_operations.py:133 platform_run_item [INFO] (37103,8662479552) - 
+The running WorkItem can be viewed at https://comps.idmod.org/#explore/WorkItems?filters=Id=c2cf6b04-9666-ed11-a9ff-b88303911bc1
+
