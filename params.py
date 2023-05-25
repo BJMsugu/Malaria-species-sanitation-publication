@@ -1,2 +1,2 @@
 exp_name = "larviciding_test"
-nSims = 20
+nSims = 50

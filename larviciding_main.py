@@ -111,7 +111,7 @@ def general_sim(serialization=0, serialized_exp_id=None):
 
         # Add reporter
         # ReportVectorStats
-        add_report_vector_stats(task, manifest, species_list=["funestus"], include_gestation=0)
+        add_report_vector_stats(task, manifest, species_list=["funestus", "arabiensis"], include_gestation=0)
 
         # ReportInterventionPopAvg
         # add_report_intervention_pop_avg(task, manifest, must_have_intervention='Larvicides')

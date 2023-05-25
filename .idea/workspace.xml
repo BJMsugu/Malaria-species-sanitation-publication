@@ -1,7 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="918fc308-3bc6-4666-aa69-fe31a30f33ef" name="Changes" comment="First version of data parsing code" />
+    <list default="true" id="918fc308-3bc6-4666-aa69-fe31a30f33ef" name="Changes" comment="First pipeline trial">
+      <change afterPath="$PROJECT_DIR$/COMPS_ID" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/analyzers/COMPS_log.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/analyzers/idmtools.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/larvicide_incidence_target_arab.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/larvicide_incidence_target_arab_full.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/larvicide_incidence_target_both.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/larvicide_incidence_target_both_full.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/larvicide_incidence_target_fune.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/larvicide_incidence_target_fune_full.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/larvicide_prevalence_target_arab.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/larvicide_prevalence_target_both.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/larvicide_prevalence_target_fune.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data_parsing/exercise_ploting.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/demographics.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/idmtools.ini" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/insert_chart_parsing.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/plotting/1. Incidence reduction plot targeting An. arabiensis.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/plotting/2. Incidence reduction plot targeting An. funestus.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/plotting/3. Incidence reduction plot targeting both An. funestus and An. arabiensis.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/plotting/HBR simulated Vs Kaindoa's data.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/plotting/Prevalence graph RDT prevalence.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/plotting/Prevalence graph.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/plotting/comparisons incidence.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/plotting/plot_eir.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/plotting/plot_eir_reduction.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/plotting/plot_incidence.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/plotting/plot_prevalence.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/plotting/simulated vs kaindoa data plotting.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/malaria-larviciding.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/malaria-larviciding.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/COMPS_log.log" beforeDir="false" afterPath="$PROJECT_DIR$/COMPS_log.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/analyzers/InsetChartAnalyzer.py" beforeDir="false" afterPath="$PROJECT_DIR$/analyzers/InsetChartAnalyzer.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/helpers.py" beforeDir="false" afterPath="$PROJECT_DIR$/helpers.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/idmtools.log" beforeDir="false" afterPath="$PROJECT_DIR$/idmtools.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/larviciding_main.py" beforeDir="false" afterPath="$PROJECT_DIR$/larviciding_main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/params.py" beforeDir="false" afterPath="$PROJECT_DIR$/params.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run_ssmt_analysis.py" beforeDir="false" afterPath="$PROJECT_DIR$/run_ssmt_analysis.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -35,11 +73,12 @@
 }</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
       <recent name="D:\Work\Github\malaria-larviciding\download" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.exercise_graphs">
-    <configuration name="Betwel_test" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Python.plot_prevalence">
+    <configuration name="comparisons eir" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="malaria-larviciding" />
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
@@ -47,11 +86,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/plotting" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Betwel_test.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/plotting/comparisons eir.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -60,7 +99,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="exercise_graphs" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="comparisons incidence" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="malaria-larviciding" />
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
@@ -68,11 +107,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/data_parsing" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/plotting" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/data_parsing/exercise_graphs.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/plotting/comparisons incidence.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -81,7 +120,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="nn (1)" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="comparisons of different targets" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="malaria-larviciding" />
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
@@ -89,11 +128,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/data_parsing" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/plotting" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/data_parsing/nn.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/plotting/comparisons of different targets.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -102,7 +141,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="nn" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="comparisons" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="malaria-larviciding" />
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
@@ -110,11 +149,32 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/plotting" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/nn.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/plotting/comparisons.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="plot_prevalence" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="malaria-larviciding" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/plotting" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/plotting/plot_prevalence.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -125,10 +185,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.exercise_graphs" />
-        <item itemvalue="Python.nn (1)" />
-        <item itemvalue="Python.nn" />
-        <item itemvalue="Python.Betwel_test" />
+        <item itemvalue="Python.plot_prevalence" />
+        <item itemvalue="Python.comparisons incidence" />
+        <item itemvalue="Python.comparisons eir" />
+        <item itemvalue="Python.comparisons of different targets" />
+        <item itemvalue="Python.comparisons" />
       </list>
     </recent_temporary>
   </component>
@@ -183,7 +244,28 @@
       <option name="project" value="LOCAL" />
       <updated>1659375414931</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="Second version of data parsing code">
+      <created>1659375776945</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1659375776946</updated>
+    </task>
+    <task id="LOCAL-00008" summary="First pipeline trial">
+      <created>1668796024819</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1668796024821</updated>
+    </task>
+    <task id="LOCAL-00009" summary="First pipeline trial">
+      <created>1668797013440</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1668797013440</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -200,10 +282,34 @@
   <component name="VcsManagerConfiguration">
     <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
     <MESSAGE value="First version of data parsing code" />
-    <option name="LAST_COMMIT_MESSAGE" value="First version of data parsing code" />
+    <MESSAGE value="Second version of data parsing code" />
+    <MESSAGE value="First pipeline trial" />
+    <option name="LAST_COMMIT_MESSAGE" value="First pipeline trial" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/insert_chart_parsing.py</url>
+          <line>9</line>
+          <option name="timeStamp" value="15" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/insert_chart_parsing.py</url>
+          <line>7</line>
+          <option name="timeStamp" value="16" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/plotting/simulated vs kaindoa data plotting.py</url>
+          <line>21</line>
+          <option name="timeStamp" value="17" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/plotting/plot_eir_reduction.py</url>
+          <line>45</line>
+          <option name="timeStamp" value="117" />
+        </line-breakpoint>
+      </breakpoints>
       <default-breakpoints>
         <breakpoint type="python-exception">
           <properties notifyOnTerminate="true" exception="BaseException">

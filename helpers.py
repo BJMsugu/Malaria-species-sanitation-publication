@@ -11,6 +11,8 @@ from emodpy_malaria import malaria_config as malconf
 from emodpy_malaria import vector_config as vecconf
 from emodpy_malaria.interventions.treatment_seeking import add_treatment_seeking
 from emodpy_malaria.interventions.larvicide import add_larvicide
+from emodpy_malaria.vector_config import add_insecticide_resistance
+
 
 import emod_api.campaign as camp
 
@@ -92,7 +94,8 @@ def build_camp(larv_params, serialize=0, sim_duration=40 * 365):
         if not larv_params[0]:
             for i in range(int(np.ceil(90/larv_params[3]))):
                 add_larvicide(camp, start_day=larv_params[1]+i*larv_params[3], spray_coverage=larv_params[2],
-                              box_duration=0, decay_time_constant=larv_params[3], killing_effect=.98)
+                              box_duration=0, decay_time_constant=larv_params[3], killing_effect=.98,
+                              insecticide="larvicide")
 
     else:
         add_treatment_seeking(camp, targets=[{"trigger": "NewClinicalCase", "coverage": 0.8, "agemin": 15,
@@ -133,7 +136,8 @@ def set_param_fn(config):
     config.parameters.Enable_Vector_Aging = 1
     config.parameters.Enable_Natural_Mortality = 1
     config.parameters.Demographics_Filenames = ['single_node_demographics.json']
-
+    add_insecticide_resistance(config, manifest, insecticide_name='larvicide', species='arabiensis',
+                               allele_combo=[['X', 'X']], larval_killing = 1.0)
     df = get_ento_values()
 
     vecconf.add_species(config, manifest, species_to_select=["funestus"])
