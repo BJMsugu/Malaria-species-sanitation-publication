@@ -114,7 +114,7 @@ ax[2].set_title("Larvicide Decay of "+ incid_cat3.Decay.values[0], fontweight="b
 for subplot in ax:
     subplot.set_ylim(-13, 11)
     subplot.set_xticks(first_bar + width, incid_cat1_subcat1['Start_Day'], rotation=45, fontsize=6)
-plt.savefig('1. Incidence reduction plot targeting An. arabiensis.png', dpi=300, bbox_inches="tight")
+plt.savefig('1 (100 seeds). Incidence reduction plot targeting An. arabiensis.png', dpi=300, bbox_inches="tight")
 
 
 # # Targeting An. funestus

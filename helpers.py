@@ -136,8 +136,8 @@ def set_param_fn(config):
     config.parameters.Enable_Vector_Aging = 1
     config.parameters.Enable_Natural_Mortality = 1
     config.parameters.Demographics_Filenames = ['single_node_demographics.json']
-    add_insecticide_resistance(config, manifest, insecticide_name='larvicide', species='arabiensis',
-                               allele_combo=[['X', 'X']], larval_killing = 1.0)
+    add_insecticide_resistance(config, manifest, insecticide_name='larvicide', species='funestus',
+                               allele_combo=[['X', 'X']], larval_killing = 0)
     df = get_ento_values()
 
     vecconf.add_species(config, manifest, species_to_select=["funestus"])

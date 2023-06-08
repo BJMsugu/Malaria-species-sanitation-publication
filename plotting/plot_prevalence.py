@@ -4,7 +4,14 @@ import seaborn as sns
 import numpy as np
 
 prevalence_data = pd.read_csv(
-    "/Volumes/My_Space/Work/Github/malaria-larviciding/data/larvicide_prevalence_target_arab.csv")  # importing dataset
+    "/Volumes/My_Space/Work/Github/malaria-larviciding/data/larvicide_prevalence_target_arab.csv")  # Targeting An. arabiensis
+
+# prevalence_data = pd.read_csv(
+#     "/Volumes/My_Space/Work/Github/malaria-larviciding/data/larvicide_prevalence_target_fune.csv")  # Targeting An. funestus
+#
+# prevalence_data = pd.read_csv(
+#     "/Volumes/My_Space/Work/Github/malaria-larviciding/data/larvicide_prevalence_target_both.csv")  # Targeting An. funestus and An. arabiensis
+
 
 prevalence_data['Start_Day'] = prevalence_data['Start_Day'].replace([0], "Baseline")
 prevalence_data['Start_Day'] = prevalence_data['Start_Day'].replace([100], "Day 100")
@@ -168,5 +175,9 @@ plt.xlim(0, 1095)
 plt.ylim(-0.0075, 1)
 plt.xlabel('')
 plt.title("90% coverage with 21 days lasting larvicide")
-plt.savefig('When Funestus are resistant Prevalence graph RDT prevalence.png', dpi=300)
+
+plt.savefig('9. Prevalence (RDT) - Targeting An. arabiensis.png', dpi=300)
+# plt.savefig('10. Prevalence (RDT) - Targeting An. funestus.png', dpi=300)
+# plt.savefig('11. Prevalence (RDT) - Targeting both An. funestus and An. arabiensis.png', dpi=300)
+
 plt.show()

@@ -5,7 +5,7 @@ from idmtools.analysis.platform_anaylsis import PlatformAnalysis
 
 if __name__ == "__main__":
     platform = Platform('CALCULON')
-    analysis = PlatformAnalysis(platform=platform, experiment_ids=["ec32bd2d-1af6-ed11-aa06-b88303911bc1"],
+    analysis = PlatformAnalysis(platform=platform, experiment_ids=["e1683ddb-f605-ee11-aa07-b88303911bc1"],
                                 analyzers=[InsetChartAnalyzer], #VectorStatsAnalyzer],
                                 analyzers_args=[],
                                 analysis_name="Larvicide test",

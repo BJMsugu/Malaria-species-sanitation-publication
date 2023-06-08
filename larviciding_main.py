@@ -7,7 +7,7 @@ from idmtools.builders import SweepArm, ArmType, ArmSimulationBuilder
 from idmtools.core.platform_factory import Platform
 from idmtools.entities.experiment import Experiment
 from idmtools.utils.filter_simulations import FilterItem
-
+ 
 # emodpy
 from emodpy.emod_task import EMODTask
 from emodpy_malaria.reporters.builtin import add_report_vector_stats, add_report_intervention_pop_avg
@@ -112,6 +112,8 @@ def general_sim(serialization=0, serialized_exp_id=None):
         # Add reporter
         # ReportVectorStats
         add_report_vector_stats(task, manifest, species_list=["funestus", "arabiensis"], include_gestation=0)
+
+
 
         # ReportInterventionPopAvg
         # add_report_intervention_pop_avg(task, manifest, must_have_intervention='Larvicides')
