@@ -5,20 +5,11 @@
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/COMPS_ID" beforeDir="false" afterPath="$PROJECT_DIR$/COMPS_ID" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/COMPS_log.log" beforeDir="false" afterPath="$PROJECT_DIR$/COMPS_log.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/analyzers/COMPS_log.log" beforeDir="false" afterPath="$PROJECT_DIR$/analyzers/COMPS_log.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/analyzers/idmtools.log" beforeDir="false" afterPath="$PROJECT_DIR$/analyzers/idmtools.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/larvicide_incidence_target_arab.csv" beforeDir="false" afterPath="$PROJECT_DIR$/data/larvicide_incidence_target_arab.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/larvicide_incidence_target_arab_full.csv" beforeDir="false" afterPath="$PROJECT_DIR$/data/larvicide_incidence_target_arab_full.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/larvicide_prevalence_target_arab.csv" beforeDir="false" afterPath="$PROJECT_DIR$/data/larvicide_prevalence_target_arab.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/helpers.py" beforeDir="false" afterPath="$PROJECT_DIR$/helpers.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/analyzers/InsetChartAnalyzer.py" beforeDir="false" afterPath="$PROJECT_DIR$/analyzers/InsetChartAnalyzer.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/analyzers/VectorStatsAnalyzer.py" beforeDir="false" afterPath="$PROJECT_DIR$/analyzers/VectorStatsAnalyzer.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/idmtools.log" beforeDir="false" afterPath="$PROJECT_DIR$/idmtools.log" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/larviciding_main.py" beforeDir="false" afterPath="$PROJECT_DIR$/larviciding_main.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/params.py" beforeDir="false" afterPath="$PROJECT_DIR$/params.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/plotting/1. Incidence reduction plot targeting An. arabiensis.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/plotting/HBR simulated Vs Kaindoa's data.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/plotting/Prevalence graph.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/plotting/plot_incidence.py" beforeDir="false" afterPath="$PROJECT_DIR$/plotting/plot_incidence.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/plotting/plot_prevalence.py" beforeDir="false" afterPath="$PROJECT_DIR$/plotting/plot_prevalence.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/run_ssmt_analysis.py" beforeDir="false" afterPath="$PROJECT_DIR$/run_ssmt_analysis.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -58,7 +49,7 @@
       <recent name="D:\Work\Github\malaria-larviciding\download" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.plot_incidence">
+  <component name="RunManager" selected="Python.larviciding_main">
     <configuration name="larviciding_main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="malaria-larviciding" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -166,9 +157,9 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.plot_incidence" />
-        <item itemvalue="Python.run_ssmt_analysis" />
         <item itemvalue="Python.larviciding_main" />
+        <item itemvalue="Python.run_ssmt_analysis" />
+        <item itemvalue="Python.plot_incidence" />
         <item itemvalue="Python.params" />
         <item itemvalue="Python.plot_eir_reduction" />
       </list>
@@ -253,7 +244,14 @@
       <option name="project" value="LOCAL" />
       <updated>1685029304069</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="First pipeline trial">
+      <created>1686234363744</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1686234363745</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">

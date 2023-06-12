@@ -101,8 +101,7 @@ class InsetChartAnalyzer(BaseAnalyzer):
         df_inc_final['Annual EIR_std'] = list(
             df_incidence.groupby(groupby_tags)['Annual EIR'].apply(np.std))
 
-        df_prev_final.to_csv(os.path.join(output_dir, "larvicide_prevalence.csv"))
-        df_inc_final.to_csv(os.path.join(output_dir, "larvicide_incidence.csv"))
+         
 
 
 if __name__ == '__main__':
