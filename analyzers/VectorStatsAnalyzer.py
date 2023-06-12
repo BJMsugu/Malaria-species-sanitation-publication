@@ -46,7 +46,8 @@ class VectorStatsAnalyzer(BaseAnalyzer):
         """
         df = data[self.filenames[0]]
 
-        df = df[['Time', 'STATE_ADULT', 'NumInfectousBitesGiven']]
+        df = df[['Time', 'STATE_ADULT', 'NumInfectousBitesGiven', # 'HasMicrosporidia-STATE_ADULT', 'NoMicrosporidia-STATE_ADULT'
+                 ]]
 
         return df
 

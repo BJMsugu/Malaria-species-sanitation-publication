@@ -3,14 +3,19 @@
   <component name="ChangeListManager">
     <list default="true" id="918fc308-3bc6-4666-aa69-fe31a30f33ef" name="Changes" comment="First pipeline trial">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/COMPS_ID" beforeDir="false" afterPath="$PROJECT_DIR$/COMPS_ID" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/COMPS_log.log" beforeDir="false" afterPath="$PROJECT_DIR$/COMPS_log.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/analyzers/InsetChartAnalyzer.py" beforeDir="false" afterPath="$PROJECT_DIR$/analyzers/InsetChartAnalyzer.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/analyzers/VectorStatsAnalyzer.py" beforeDir="false" afterPath="$PROJECT_DIR$/analyzers/VectorStatsAnalyzer.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/larvicide_incidence_target_arab.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/larvicide_incidence_target_arab_full.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/larvicide_incidence_target_both.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/larvicide_incidence_target_both_full.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/larvicide_incidence_target_fune.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/larvicide_incidence_target_fune_full.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/larvicide_prevalence_target_arab.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/larvicide_prevalence_target_both.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/larvicide_prevalence_target_fune.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/idmtools.log" beforeDir="false" afterPath="$PROJECT_DIR$/idmtools.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/larviciding_main.py" beforeDir="false" afterPath="$PROJECT_DIR$/larviciding_main.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/params.py" beforeDir="false" afterPath="$PROJECT_DIR$/params.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run_ssmt_analysis.py" beforeDir="false" afterPath="$PROJECT_DIR$/run_ssmt_analysis.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,7 +54,7 @@
       <recent name="D:\Work\Github\malaria-larviciding\download" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.larviciding_main">
+  <component name="RunManager" selected="Python.run_ssmt_analysis">
     <configuration name="larviciding_main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="malaria-larviciding" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -157,8 +162,8 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.larviciding_main" />
         <item itemvalue="Python.run_ssmt_analysis" />
+        <item itemvalue="Python.larviciding_main" />
         <item itemvalue="Python.plot_incidence" />
         <item itemvalue="Python.params" />
         <item itemvalue="Python.plot_eir_reduction" />
@@ -251,7 +256,14 @@
       <option name="project" value="LOCAL" />
       <updated>1686234363745</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="First pipeline trial">
+      <created>1686557350314</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1686557350315</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
