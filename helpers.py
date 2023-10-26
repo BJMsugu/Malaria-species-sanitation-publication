@@ -70,7 +70,8 @@ def update_camp_type(simulation, larv_params, serialize=0, sim_duration=40 * 365
     build_camp_partial = partial(build_camp, serialize=serialize, sim_duration=sim_duration, larv_params=larv_params)
     simulation.task.create_campaign_from_callback(build_camp_partial)
 
-    return {"Baseline": larv_params[0], 'Start_Day': larv_params[1], 'Coverage': larv_params[2], 'Decay': larv_params[3]}
+    return {"Baseline": larv_params[0], 'Start_Day': larv_params[1], 'Coverage': larv_params[2],'Retreatment_interval': larv_params[3],
+            "Duration": larv_params[4]}
 
 
 def build_camp(larv_params, serialize=0, sim_duration=40 * 365):
@@ -92,10 +93,12 @@ def build_camp(larv_params, serialize=0, sim_duration=40 * 365):
                               )
 
         if not larv_params[0]:
-            for i in range(int(np.ceil(90/larv_params[3]))):
-                add_larvicide(camp, start_day=larv_params[1]+i*larv_params[3], spray_coverage=larv_params[2],
-                              box_duration=0, decay_time_constant=larv_params[3], killing_effect=.98,
-                              insecticide="larvicide")
+            for days in range(0, (365*10), 365): #I have added this so that larviciding is done every years (confirm if this is correct)
+                for i in range(int(np.ceil(larv_params[4] / larv_params[3]))):
+                        add_larvicide(camp, start_day=larv_params[1] + (i * larv_params[3]) + days,
+                                      spray_coverage=larv_params[2],
+                                      box_duration=2, decay_time_constant=0, killing_effect=.98,
+                                      insecticide="larvicide")
 
     else:
         add_treatment_seeking(camp, targets=[{"trigger": "NewClinicalCase", "coverage": 0.8, "agemin": 15,
@@ -136,8 +139,8 @@ def set_param_fn(config):
     config.parameters.Enable_Vector_Aging = 1
     config.parameters.Enable_Natural_Mortality = 1
     config.parameters.Demographics_Filenames = ['single_node_demographics.json']
-    add_insecticide_resistance(config, manifest, insecticide_name='larvicide', species='funestus',
-                               allele_combo=[['X', 'X']], larval_killing = 0)
+    add_insecticide_resistance(config, manifest, insecticide_name='larvicide', species='arabiensis',
+                               allele_combo=[['X', 'X']], larval_killing = 1)
     df = get_ento_values()
 
     vecconf.add_species(config, manifest, species_to_select=["funestus"])

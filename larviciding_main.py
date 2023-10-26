@@ -84,7 +84,7 @@ def general_sim(serialization=0, serialized_exp_id=None):
         arabiensis = [8.5]
         lh_prod = list(product(funestus, arabiensis))
         species = ['funestus', 'arabiensis']
-        func = partial(update_serialize, species=species, serialization=serialization, sim_duration=6 * 365,
+        func = partial(update_serialize, species=species, serialization=serialization, sim_duration=10 * 365,
                        serialized_population_path_df=serialized_population_path_df)
         arm.add_sweep_definition(func, lh_prod)
 
@@ -92,17 +92,18 @@ def general_sim(serialization=0, serialized_exp_id=None):
         arm.add_sweep_definition(sweep_sim_random_seed, range(params.nSims))
 
         # Create baseline
-        func = partial(update_camp_type, serialize=serialization, sim_duration=6 * 365)
+        func = partial(update_camp_type, serialize=serialization, sim_duration=10 * 365)
         arm.add_sweep_definition(func, [(True, 0, 0, 0)])
         builder.add_arm(arm)
 
         # Sweep campaign parameters
         baseline = [False]
-        start_times = [100, 150, 200]
-        coverages = [0.5, 0.7, 0.9]
-        decay = [7, 14, 21]
-        larv_params = list(product(baseline, start_times, coverages, decay))
-        func = partial(update_camp_type, serialize=serialization, sim_duration=6 * 365)
+        start_times = [32, 91, 152, 213, 274, 335]
+        coverages = [0.6, 0.7, 0.8]
+        retreatment_interval = [7, 14]
+        duration = [90, 120, 150]
+        larv_params = list(product(baseline, start_times, coverages, retreatment_interval, duration))
+        func = partial(update_camp_type, serialize=serialization, sim_duration=10 * 365)
         arm.add_sweep_definition(func, larv_params)
         builder.add_arm(arm)
 
@@ -122,8 +123,8 @@ def general_sim(serialization=0, serialized_exp_id=None):
         arm = SweepArm(type=ArmType.cross)
 
         # Sweep funestus and arabiensis larval capacity
-        funestus = [9.6, 9.7,9.8]
-        arabiensis = [8.4, 8.5, 8.6]
+        funestus = [9.8]
+        arabiensis = [8.5]
         lh_prod = list(product(funestus, arabiensis))
         species = ['funestus', 'arabiensis']
         func = partial(update_serialize, species=species, serialization=serialization, sim_duration=40 * 365,
@@ -137,8 +138,8 @@ def general_sim(serialization=0, serialized_exp_id=None):
         baseline = [True]
         start_times = [0]
         coverages = [0]
-        decay = [7]
-        larv_params = list(product(baseline, start_times, coverages, decay))
+        retreatment_interval = [7]
+        larv_params = list(product(baseline, start_times, coverages, retreatment_interval))
         func = partial(update_camp_type, serialize=serialization, sim_duration=40 * 365)
         arm.add_sweep_definition(func, larv_params)
 
@@ -174,7 +175,7 @@ if __name__ == "__main__":
     # print("...done.")
 
     serialization = 0
-    serialization_experiment_id = '3defd3ac-375e-ed11-a9ff-b88303911bc1' # Enter experiment ID here
+    serialization_experiment_id = '0b8a0d9d-4564-ee11-aa0b-b88303911bc1' # Enter experiment ID here
     # serialization = 1
     # serialization_experiment_id = None
     general_sim(serialization=serialization, serialized_exp_id=serialization_experiment_id)
