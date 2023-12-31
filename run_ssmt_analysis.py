@@ -5,10 +5,10 @@ from idmtools.analysis.platform_anaylsis import PlatformAnalysis
 
 if __name__ == "__main__":
     platform = Platform('CALCULON')
-    analysis = PlatformAnalysis(platform=platform, experiment_ids=["94cfb734-0e6c-ee11-aa0b-b88303911bc1"],
+    analysis = PlatformAnalysis(platform=platform, experiment_ids=["f6d3abbe-8da5-ee11-9eff-b88303912b51"],
                                 analyzers=[InsetChartAnalyzer], #VectorStatsAnalyzer],
                                 analyzers_args=[],
-                                analysis_name="larviciding dur150 both box 2 days",
+                                analysis_name="larviciding",
                                 extra_args=dict(partial_analyze_ok=True)
                                 )
 

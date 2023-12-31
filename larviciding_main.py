@@ -7,18 +7,18 @@ from idmtools.builders import SweepArm, ArmType, ArmSimulationBuilder
 from idmtools.core.platform_factory import Platform
 from idmtools.entities.experiment import Experiment
 from idmtools.utils.filter_simulations import FilterItem
- 
+from itertools import product
+
 # emodpy
 from emodpy.emod_task import EMODTask
 from emodpy_malaria.reporters.builtin import add_report_vector_stats, add_report_intervention_pop_avg
-
+                          
 from helpers import *
 import params as params
 import manifest as manifest
 
 from functools import partial
 import pandas as pd
-from itertools import product
 
 
 def get_serialization_paths(platform, serialization_exp_id):
@@ -84,7 +84,7 @@ def general_sim(serialization=0, serialized_exp_id=None):
         arabiensis = [8.5]
         lh_prod = list(product(funestus, arabiensis))
         species = ['funestus', 'arabiensis']
-        func = partial(update_serialize, species=species, serialization=serialization, sim_duration=10 * 365,
+        func = partial(update_serialize, species=species, serialization=serialization, sim_duration=6 * 365,
                        serialized_population_path_df=serialized_population_path_df)
         arm.add_sweep_definition(func, lh_prod)
 
@@ -92,18 +92,21 @@ def general_sim(serialization=0, serialized_exp_id=None):
         arm.add_sweep_definition(sweep_sim_random_seed, range(params.nSims))
 
         # Create baseline
-        func = partial(update_camp_type, serialize=serialization, sim_duration=10 * 365)
-        arm.add_sweep_definition(func, [(True, 0, 0, 0)])
+        func = partial(update_camp_type, serialize=serialization, sim_duration=6 * 365)
+        arm.add_sweep_definition(func, [(True, 0, 0, 0, 0, 0, 0, 0, 0, 0)])
         builder.add_arm(arm)
 
         # Sweep campaign parameters
         baseline = [False]
         start_times = [32, 91, 152, 213, 274, 335]
-        coverages = [0.6, 0.7, 0.8]
-        retreatment_interval = [7, 14]
+        coverages = [0, 0.6, 0.7, 0.8, 0.9, 1.0]
+        retreatment_interval = [7, 14, 150]
         duration = [90, 120, 150]
-        larv_params = list(product(baseline, start_times, coverages, retreatment_interval, duration))
-        func = partial(update_camp_type, serialize=serialization, sim_duration=10 * 365)
+        ITN_Start_times = [32, 152]
+        ITN_coverages = [0, 0.6, 0.8]
+        larv_params = list(product(baseline, start_times, coverages, retreatment_interval, duration,
+                                   ITN_Start_times, ITN_coverages))
+        func = partial(update_camp_type, serialize=serialization, sim_duration=6 * 365)
         arm.add_sweep_definition(func, larv_params)
         builder.add_arm(arm)
 
@@ -112,7 +115,9 @@ def general_sim(serialization=0, serialized_exp_id=None):
 
         # Add reporter
         # ReportVectorStats
-        add_report_vector_stats(task, manifest, species_list=["funestus", "arabiensis"], stratify_by_species=1, include_gestation=0)
+
+        add_report_vector_stats(task, manifest, species_list=["funestus", "arabiensis"],
+                                stratify_by_species=1, include_gestation=0)
 
         # ReportInterventionPopAvg
         # add_report_intervention_pop_avg(task, manifest, must_have_intervention='Larvicides')
@@ -139,7 +144,11 @@ def general_sim(serialization=0, serialized_exp_id=None):
         start_times = [0]
         coverages = [0]
         retreatment_interval = [7]
-        larv_params = list(product(baseline, start_times, coverages, retreatment_interval))
+        duration = [0]
+        ITN_Start_times = [0]
+        ITN_coverages = [0]
+        larv_params = list(product(baseline, start_times, coverages, retreatment_interval, duration,
+                                   ITN_Start_times, ITN_coverages))
         func = partial(update_camp_type, serialize=serialization, sim_duration=40 * 365)
         arm.add_sweep_definition(func, larv_params)
 
@@ -174,8 +183,12 @@ if __name__ == "__main__":
     # get_model_files( plan, manifest )
     # print("...done.")
 
+    # serialization = 0
+    # serialization_experiment_id = '0b8a0d9d-4564-ee11-aa0b-b88303911bc1' # Enter experiment ID here
+
+
     serialization = 0
-    serialization_experiment_id = '0b8a0d9d-4564-ee11-aa0b-b88303911bc1' # Enter experiment ID here
+    serialization_experiment_id = 'a6a921b6-e0a5-ee11-9eff-b88303912b51' # Enter experiment ID here
     # serialization = 1
     # serialization_experiment_id = None
     general_sim(serialization=serialization, serialized_exp_id=serialization_experiment_id)

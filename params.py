@@ -1,2 +1,2 @@
-exp_name = "larviciding_dur150_both_bx2"
-nSims = 20
+exp_name = "larviciding_targeting_both"
+nSims = 10

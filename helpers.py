@@ -11,7 +11,11 @@ from emodpy_malaria import malaria_config as malconf
 from emodpy_malaria import vector_config as vecconf
 from emodpy_malaria.interventions.treatment_seeking import add_treatment_seeking
 from emodpy_malaria.interventions.larvicide import add_larvicide
+import emodpy_malaria.interventions.bednet as bednet
+from emodpy_malaria.interventions.usage_dependent_bednet import add_scheduled_usage_dependent_bednet
 from emodpy_malaria.vector_config import add_insecticide_resistance
+
+from emodpy_malaria.malaria_vector_species_params import species_params
 
 
 import emod_api.campaign as camp
@@ -23,7 +27,6 @@ def sweep_sim_random_seed(simulation, value):
 
 
 def sweep_sim_larval_capacity(simulation, species, value):
-
     for j, s in enumerate(species):
         for i, vsp in enumerate(simulation.task.config.parameters.Vector_Species_Params):
             if vsp['Name'] == s:
@@ -45,8 +48,9 @@ def update_serialize(simulation, larval_multiplier, species, serialization=0, si
 
     else:
         serialized_population_path = serialized_population_path_df[
-            (serialized_population_path_df['Larval_Capacity_'+species[0]] == larval_multiplier[0])
-        & (serialized_population_path_df['Larval_Capacity_'+species[1]] == larval_multiplier[1])]['Outpath'].values[0]
+            (serialized_population_path_df['Larval_Capacity_' + species[0]] == larval_multiplier[0])
+            & (serialized_population_path_df['Larval_Capacity_' + species[1]] == larval_multiplier[1])][
+            'Outpath'].values[0]
         simulation.task.config.parameters.Simulation_Duration = sim_duration
         simulation.task.config.parameters.Serialization_Mask_Node_Read = 0
         simulation.task.config.parameters.Serialization_Mask_Node_Write = 0
@@ -70,8 +74,9 @@ def update_camp_type(simulation, larv_params, serialize=0, sim_duration=40 * 365
     build_camp_partial = partial(build_camp, serialize=serialize, sim_duration=sim_duration, larv_params=larv_params)
     simulation.task.create_campaign_from_callback(build_camp_partial)
 
-    return {"Baseline": larv_params[0], 'Start_Day': larv_params[1], 'Coverage': larv_params[2],'Retreatment_interval': larv_params[3],
-            "Duration": larv_params[4]}
+    return {"Baseline": larv_params[0], 'Start_Day': larv_params[1], 'Coverage': larv_params[2],
+            'Retreatment_interval': larv_params[3], 'Duration': larv_params[4], 'ITN_Start_Day': larv_params[5],
+            'ITN_coverage': larv_params[6]}
 
 
 def build_camp(larv_params, serialize=0, sim_duration=40 * 365):
@@ -89,16 +94,38 @@ def build_camp(larv_params, serialize=0, sim_duration=40 * 365):
                                              {"trigger": "NewSevereCase", "coverage": 0.8, "seek": 0.6, "rate": 0.5}],
                               drug=['Artemether', 'Lumefantrine'],
                               start_day=0,
-                              broadcast_event_name='Received_Treatment'
-                              )
+                              broadcast_event_name='Received_Treatment')
 
         if not larv_params[0]:
-            for days in range(0, (365*10), 365): #I have added this so that larviciding is done every years (confirm if this is correct)
+            for i in range(int(np.ceil((6*365)/(3*365)))):
+                if i == 2:
+                    add_scheduled_usage_dependent_bednet(camp, start_day=larv_params[5] + (3 * 365),
+                                                         demographic_coverage=larv_params[6],
+                                                         insecticide='bednets',
+                                                         discard_config={'Expiration_Period_Distribution':
+                                                                             "EXPONENTIAL_DISTRIBUTION",
+                                                                         'Expiration_Period_Exponential': 730},
+                                                         blocking_initial_effect=0.9,
+                                                         blocking_decay_time_constant=730,
+                                                         killing_initial_effect=0.55,
+                                                         killing_decay_time_constant=1460)
+            else:
+                pass  # do nothing
+
+            for days in range((365 * 3), (365 * 6),
+                              365):  # I have added this so that larviciding is done every year starting at the fourth  year
                 for i in range(int(np.ceil(larv_params[4] / larv_params[3]))):
+                    if larv_params[4] < 90:
                         add_larvicide(camp, start_day=larv_params[1] + (i * larv_params[3]) + days,
                                       spray_coverage=larv_params[2],
                                       box_duration=2, decay_time_constant=0, killing_effect=.98,
                                       insecticide="larvicide")
+                    else:
+                        add_larvicide(camp, start_day=larv_params[1] + (i * larv_params[3]) + days,
+                                      spray_coverage=larv_params[2],
+                                      box_duration=0, decay_time_constant=larv_params[3], killing_effect=.7,
+                                      insecticide="larvicide")
+
 
     else:
         add_treatment_seeking(camp, targets=[{"trigger": "NewClinicalCase", "coverage": 0.8, "agemin": 15,
@@ -139,8 +166,21 @@ def set_param_fn(config):
     config.parameters.Enable_Vector_Aging = 1
     config.parameters.Enable_Natural_Mortality = 1
     config.parameters.Demographics_Filenames = ['single_node_demographics.json']
-    add_insecticide_resistance(config, manifest, insecticide_name='larvicide', species='arabiensis',
-                               allele_combo=[['X', 'X']], larval_killing = 1)
+
+
+    add_insecticide_resistance(config, manifest, insecticide_name='larvicide', species='funestus',
+                                   allele_combo=[['X', 'X']], larval_killing=1)
+
+    add_insecticide_resistance(config, manifest, insecticide_name='bednets', species='funestus', ##resistance of funestus against bednet
+                                   allele_combo=[['X', 'X']], killing=(1-0.782))
+
+    add_insecticide_resistance(config, manifest, insecticide_name='bednets', species='arabiensis', ##resistance of arabiensis against bednet
+                               allele_combo=[['X', 'X']], killing=(1-0.631))
+
+
+
+
+
     df = get_ento_values()
 
     vecconf.add_species(config, manifest, species_to_select=["funestus"])
@@ -154,6 +194,7 @@ def set_param_fn(config):
                                                                                    182.5, 212.917, 243.333,
                                                                                    273.75, 304.167, 334.583],
                                                                          "Values": values})],
+                              Indoor_Feeding_Fraction=0.782,     #Is this the correct way of adding indoor biting proportions?
                               overwrite=True)
 
     vecconf.add_species(config, manifest, species_to_select=["arabiensis"])
@@ -167,13 +208,13 @@ def set_param_fn(config):
                                                                                    182.5, 212.917, 243.333,
                                                                                    273.75, 304.167, 334.583],
                                                                          "Values": values})],
+                              Indoor_Feeding_Fraction=0.631,     #Is this the correct way of adding indoor biting proportions?
                               overwrite=True)
 
     return config
 
 
 def get_ento_values():
-
     file = '/Volumes/My_Space/Work/Github/malaria-larviciding/data_parsing/Kaindoa_Dataset aggreagates.csv'
 
     df = pd.read_csv(file)

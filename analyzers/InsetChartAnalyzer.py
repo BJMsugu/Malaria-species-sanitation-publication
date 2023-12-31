@@ -23,7 +23,8 @@ class InsetChartAnalyzer(BaseAnalyzer):
 
     def __init__(self, title='idm', tags=None):
         super().__init__(filenames=["output\\InsetChart.json"])
-        self.tags = ['Baseline', "Coverage", 'Retreatment_interval', 'Start_Day', 'Run_Number']
+        self.tags = ['Baseline', "Coverage", 'Retreatment_interval', 'ITN_Start_Day', 'ITN_coverage',
+                     'Start_Day', 'Duration', 'Run_Number']
         print(title)
 
     def initialize(self):
@@ -66,6 +67,8 @@ class InsetChartAnalyzer(BaseAnalyzer):
                                     'Daily Bites per Human', 'Daily incedence', 'Daily EIR'])
         df_i = pd.DataFrame(list(zip([sum(incidence)], [elimination], [annual_eir])),
                           columns=['New Clinical Cases', 'Elimination', 'Annual EIR'])
+
+        # df_p = df_p[df_p['Time'] >= (365 * 3)]  # Intervention started on the end of the third year so filter the data for years of intervention
 
         return df_p, df_i
 
