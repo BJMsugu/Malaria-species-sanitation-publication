@@ -172,10 +172,10 @@ def set_param_fn(config):
                                    allele_combo=[['X', 'X']], larval_killing=1)
 
     add_insecticide_resistance(config, manifest, insecticide_name='bednets', species='funestus', ##resistance of funestus against bednet
-                                   allele_combo=[['X', 'X']], killing=(1-0.782))
+                                   allele_combo=[['X', 'X']], killing=.25)
 
     add_insecticide_resistance(config, manifest, insecticide_name='bednets', species='arabiensis', ##resistance of arabiensis against bednet
-                               allele_combo=[['X', 'X']], killing=(1-0.631))
+                               allele_combo=[['X', 'X']], killing=.8)
 
 
 
