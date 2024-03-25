@@ -11,7 +11,7 @@ from itertools import product
 
 # emodpy
 from emodpy.emod_task import EMODTask
-from emodpy_malaria.reporters.builtin import add_report_vector_stats, add_report_intervention_pop_avg
+from emodpy_malaria.reporters.builtin import add_report_vector_stats, add_report_intervention_pop_avg, add_malaria_summary_report
                           
 from helpers import *
 import params as params
@@ -118,6 +118,10 @@ def general_sim(serialization=0, serialized_exp_id=None):
 
         add_report_vector_stats(task, manifest, species_list=["funestus", "arabiensis"],
                                 stratify_by_species=1, include_gestation=0)
+
+        # Malaria summary report
+        add_malaria_summary_report(task, manifest, age_bins=[5, 15, 125], reporting_interval=365, 
+                                   filename_suffix='Annual', end_day=10*365, max_number_reports=100)
 
         # ReportInterventionPopAvg
         # add_report_intervention_pop_avg(task, manifest, must_have_intervention='Larvicides')
