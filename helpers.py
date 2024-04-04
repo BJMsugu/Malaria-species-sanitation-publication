@@ -15,6 +15,8 @@ import emodpy_malaria.interventions.bednet as bednet
 from emodpy_malaria.interventions.usage_dependent_bednet import add_scheduled_usage_dependent_bednet
 from emodpy_malaria.vector_config import add_insecticide_resistance
 
+from emodpy_malaria.reporters.builtin import add_malaria_summary_report
+
 from emodpy_malaria.malaria_vector_species_params import species_params
 
 
@@ -73,6 +75,11 @@ def update_camp_type(simulation, larv_params, serialize=0, sim_duration=40 * 365
     # simulation.task.config.parameters.Run_Number = value
     build_camp_partial = partial(build_camp, serialize=serialize, sim_duration=sim_duration, larv_params=larv_params)
     simulation.task.create_campaign_from_callback(build_camp_partial)
+
+    # Malaria summary report
+    for msr_startday in (32, 91, 152, 213, 274, 335):
+        add_malaria_summary_report(simulation.task, manifest=manifest, age_bins=[5, 15, 125], reporting_interval=365,
+                                   filename_suffix='Annual', end_day=(6*365), max_number_reports=(6*365))
 
     return {"Baseline": larv_params[0], 'Start_Day': larv_params[1], 'Coverage': larv_params[2],
             'Retreatment_interval': larv_params[3], 'Duration': larv_params[4], 'ITN_Start_Day': larv_params[5],
