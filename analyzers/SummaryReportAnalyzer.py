@@ -23,7 +23,9 @@ class SummaryReportAnalyzer(BaseAnalyzer):
 
     def __init__(self, title='idm', tags=None):
         super().__init__(filenames=["output\\MalariaSummaryReport_Annual.json"])
-        self.tags = ['Baseline', "Coverage", 'Retreatment_interval', 'Start_Day', 'Run_Number']
+        self.tags = ['Baseline', "Coverage", 'Retreatment_interval', 'ITN_Start_Day', 'ITN_coverage',
+                     'Start_Day', 'Campaign duration', 'Run_Number', 'Larval_Capacity_funestus',
+                     'Larval_Capacity_arabiensis']
         self.age_bins = ['5', '15', '125']
         print(title)
 
@@ -55,7 +57,8 @@ class SummaryReportAnalyzer(BaseAnalyzer):
             incidence_dict = dict(zip(self.age_bins,
                                   list(true_incidence[i])))
             df = pd.concat([df, pd.DataFrame(incidence_dict, index=[i])])
-        df.reset_index(names=['Year'], inplace=True)
+        df.reset_index(inplace=True)
+        df.rename(columns={'index': 'Year'}, inplace=True)
 
         return df
 
@@ -74,7 +77,7 @@ class SummaryReportAnalyzer(BaseAnalyzer):
             for t in self.tags:
                 dftemp[t] = [s.tags[t]]*len(v)
             df = pd.concat([df, dftemp])
-        df.to_csv(os.path.join(output_dir, "ITN_vax_incidence_all.csv"))
+        df.to_csv(os.path.join(output_dir, "ITN_larviciding_incidence_all.csv"))
 
         groupby_tags = self.tags
         groupby_tags.remove('Run_Number')
@@ -83,7 +86,7 @@ class SummaryReportAnalyzer(BaseAnalyzer):
         for c in self.age_bins:
             df_final[c + '_std'] = list(df_final_std[c])
 
-        df_final.to_csv(os.path.join(output_dir, "ITN_vax_incidence.csv"))
+        df_final.to_csv(os.path.join(output_dir, "ITN_larviciding_incidence_means.csv"))
 
 
 if __name__ == '__main__':
@@ -97,7 +100,7 @@ if __name__ == '__main__':
         analyzers = [SummaryReportAnalyzer()]
 
         # Set the experiment id you want to analyze
-        experiment_id = 'f36d11e6-8cdf-eb11-a9ec-b88303911bc1'
+        experiment_id = '40dcfd5b-efec-ee11-9f02-9440c9bee941'
 
         # Specify the id Type, in this case an Experiment on COMPS
         manager = AnalyzeManager(partial_analyze_ok=True, ids=[(experiment_id, ItemType.EXPERIMENT)],
