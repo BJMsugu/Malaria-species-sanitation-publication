@@ -25,6 +25,7 @@ class InsetChartAnalyzer(BaseAnalyzer):
         super().__init__(filenames=["output\\InsetChart.json"])
         self.tags = ['Baseline', "Coverage", 'Retreatment_interval', 'Start_Day', 'Campaign duration', 'ITN_Start_Day',
                      'ITN_coverage', 'Run_Number', 'Larval_Capacity_funestus', 'Larval_Capacity_arabiensis']
+
         print(title)
 
     def initialize(self):

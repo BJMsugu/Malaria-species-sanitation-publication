@@ -20,7 +20,7 @@ if __name__ == "__main__":
                                              extra_args=dict(partial_analyze_ok=True)
                                              )
         analysis = platform_analysis
-
         analysis.analyze(check_status=True)
         wi = analysis.get_work_item()
         print(wi)
+        
