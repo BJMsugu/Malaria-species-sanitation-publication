@@ -1,7 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="918fc308-3bc6-4666-aa69-fe31a30f33ef" name="Changes" comment="Third pipeline trial" />
+    <list default="true" id="918fc308-3bc6-4666-aa69-fe31a30f33ef" name="Changes" comment="SummaryReportAnalyzer">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/COMPS_ID" beforeDir="false" afterPath="$PROJECT_DIR$/COMPS_ID" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/COMPS_log.log" beforeDir="false" afterPath="$PROJECT_DIR$/COMPS_log.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/analyzers/COMPS_log.log" beforeDir="false" afterPath="$PROJECT_DIR$/analyzers/COMPS_log.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/analyzers/InsetChartAnalyzer.py" beforeDir="false" afterPath="$PROJECT_DIR$/analyzers/InsetChartAnalyzer.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/analyzers/SummaryReportAnalyzer.py" beforeDir="false" afterPath="$PROJECT_DIR$/analyzers/SummaryReportAnalyzer.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/analyzers/idmtools.log" beforeDir="false" afterPath="$PROJECT_DIR$/analyzers/idmtools.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/helpers.py" beforeDir="false" afterPath="$PROJECT_DIR$/helpers.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/idmtools.log" beforeDir="false" afterPath="$PROJECT_DIR$/idmtools.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/insert_chart_parsing.py" beforeDir="false" afterPath="$PROJECT_DIR$/insert_chart_parsing.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/larviciding_main.py" beforeDir="false" afterPath="$PROJECT_DIR$/larviciding_main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/params.py" beforeDir="false" afterPath="$PROJECT_DIR$/params.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run_ssmt_analysis.py" beforeDir="false" afterPath="$PROJECT_DIR$/run_ssmt_analysis.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -16,11 +30,13 @@
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RESET_MODE" value="HARD" />
   </component>
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
   </component>
   <component name="ProjectId" id="1wg6eBdXeppe52Gk001ARrLKT1V" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -40,8 +56,8 @@
       <recent name="D:\Work\Github\malaria-larviciding\download" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.larviciding_main">
-    <configuration name="ITN_distribution_example" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Python.temp 2">
+    <configuration name="analysis of the simulation data_plot all data" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="malaria-larviciding" />
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
@@ -49,32 +65,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$USER_HOME$/Downloads/ACOMVEC_EMOD/ITN_distribution_example" />
-      <option name="IS_MODULE_SDK" value="false" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$USER_HOME$/Downloads/ACOMVEC_EMOD/ITN_distribution_example/ITN_distribution_example.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration name="helpers" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="malaria-larviciding" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/plotting" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/helpers.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/plotting/analysis of the simulation data_plot all data.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -125,7 +120,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="try" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="temp 2" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="malaria-larviciding" />
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
@@ -137,7 +132,28 @@
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/plotting/try.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/plotting/temp 2.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="temp" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="malaria-larviciding" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/plotting" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/plotting/temp.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -148,11 +164,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.larviciding_main" />
-        <item itemvalue="Python.helpers" />
+        <item itemvalue="Python.temp 2" />
+        <item itemvalue="Python.analysis of the simulation data_plot all data" />
         <item itemvalue="Python.run_ssmt_analysis" />
-        <item itemvalue="Python.ITN_distribution_example" />
-        <item itemvalue="Python.try" />
+        <item itemvalue="Python.larviciding_main" />
+        <item itemvalue="Python.temp" />
       </list>
     </recent_temporary>
   </component>
@@ -284,7 +300,42 @@
       <option name="project" value="LOCAL" />
       <updated>1704041558892</updated>
     </task>
-    <option name="localTasksCounter" value="18" />
+    <task id="LOCAL-00018" summary="helpers">
+      <created>1712267564604</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1712267564605</updated>
+    </task>
+    <task id="LOCAL-00019" summary="larviciding main">
+      <created>1712267585667</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1712267585667</updated>
+    </task>
+    <task id="LOCAL-00020" summary="ssmt analysis">
+      <created>1712267611323</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1712267611323</updated>
+    </task>
+    <task id="LOCAL-00021" summary="ssmt analysis">
+      <created>1712353525459</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1712353525461</updated>
+    </task>
+    <task id="LOCAL-00022" summary="SummaryReportAnalyzer">
+      <created>1712353548910</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1712353548910</updated>
+    </task>
+    <option name="localTasksCounter" value="23" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -305,7 +356,11 @@
     <MESSAGE value="First pipeline trial" />
     <MESSAGE value="Second pipeline trial" />
     <MESSAGE value="Third pipeline trial" />
-    <option name="LAST_COMMIT_MESSAGE" value="Third pipeline trial" />
+    <MESSAGE value="helpers" />
+    <MESSAGE value="larviciding main" />
+    <MESSAGE value="ssmt analysis" />
+    <MESSAGE value="SummaryReportAnalyzer" />
+    <option name="LAST_COMMIT_MESSAGE" value="SummaryReportAnalyzer" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -369,6 +424,25 @@
           <url>file://$PROJECT_DIR$/plotting/analysis of the simulation data3.py</url>
           <line>181</line>
           <option name="timeStamp" value="223" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/run_ssmt_analysis.py</url>
+          <option name="timeStamp" value="540" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/plotting/temp.py</url>
+          <line>43</line>
+          <option name="timeStamp" value="542" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/plotting/temp.py</url>
+          <line>39</line>
+          <option name="timeStamp" value="547" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/plotting/analysis of the simulation data_plot all data.py</url>
+          <line>428</line>
+          <option name="timeStamp" value="551" />
         </line-breakpoint>
       </breakpoints>
       <default-breakpoints>

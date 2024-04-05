@@ -1,2 +1,2 @@
-exp_name = "larviciding_targeting_both"
+exp_name = "larviciding_targeting_arabiensis"
 nSims = 10

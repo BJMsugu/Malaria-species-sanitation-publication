@@ -1,6 +1,6 @@
 import json
 
-file = "/Volumes/My_Space/Work/Github/malaria-larviciding/data/InsetChart.json"
+file = "/Users/betweljohn/Downloads/output/InsetChart.json"
 
 with open(file, 'r') as f:
   data = json.load(f)
