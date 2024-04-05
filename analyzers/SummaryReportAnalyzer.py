@@ -23,9 +23,8 @@ class SummaryReportAnalyzer(BaseAnalyzer):
 
     def __init__(self, title='idm', tags=None):
         super().__init__(filenames=["output\\MalariaSummaryReport_Annual.json"])
-        self.tags = ['Baseline', "Coverage", 'Retreatment_interval', 'ITN_Start_Day', 'ITN_coverage',
-                     'Start_Day', 'Campaign duration', 'Run_Number', 'Larval_Capacity_funestus',
-                     'Larval_Capacity_arabiensis']
+        self.tags = ['Baseline', "Coverage", 'Retreatment_interval', 'ITN_Start_Day', 'ITN_coverage', 'Start_Day',
+                     'Campaign duration', 'Run_Number', 'Larval_Capacity_funestus', 'Larval_Capacity_arabiensis']
         self.age_bins = ['5', '15', '125']
         print(title)
 

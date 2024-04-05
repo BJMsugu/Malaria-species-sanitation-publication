@@ -193,10 +193,6 @@ if __name__ == "__main__":
     # get_model_files( plan, manifest )
     # print("...done.")
 
-    # serialization = 0
-    # serialization_experiment_id = '9d1abee4-09d8-ee11-aa11-b88303911bc1' # Enter experiment ID here
-
-
     serialization = 0
     serialization_experiment_id = '3a65f6c1-66f2-ee11-aa12-b88303911bc1' # Enter experiment ID here
     # serialization = 1

@@ -9,8 +9,7 @@ if __name__ == "__main__":
 
     experiments = {"5573a590-4bf3-ee11-aa12-b88303911bc1": "ITN with larv_trg_both",
                    "bed678d2-4cf3-ee11-aa12-b88303911bc1": "ITN with larv_trg_funestus",
-                   "3b4deeec-4df3-ee11-aa12-b88303911bc1": "ITN with larv_trg_arabiensis"
-                   }  #this part can be deleted as it was not in the original code
+                   "3b4deeec-4df3-ee11-aa12-b88303911bc1": "ITN with larv_trg_arabiensis"}  #this part can be deleted as it was not in the original code
 
     for experiment_id, experiment_name in experiments.items(): #this part can be deleted as it was not in the original code
 

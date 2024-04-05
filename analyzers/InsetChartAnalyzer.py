@@ -27,8 +27,6 @@ class InsetChartAnalyzer(BaseAnalyzer):
                      'ITN_coverage', 'Run_Number', 'Larval_Capacity_funestus', 'Larval_Capacity_arabiensis']
         print(title)
 
-
-
     def initialize(self):
         """
         Initialize our Analyzer. At the moment, this just creates our output folder

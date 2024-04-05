@@ -174,7 +174,7 @@ def set_param_fn(config):
     config.parameters.Demographics_Filenames = ['single_node_demographics.json']
 
 
-    add_insecticide_resistance(config, manifest, insecticide_name='bti', species='funestus',
+    add_insecticide_resistance(config, manifest, insecticide_name='bti', species='arabiensis',
                                    allele_combo=[['X', 'X']], larval_killing=.06, killing=0)
 
     add_insecticide_resistance(config, manifest, insecticide_name='Permethrin', species='funestus', ##resistance of funestus against bednet
