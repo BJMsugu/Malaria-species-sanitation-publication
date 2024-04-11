@@ -116,7 +116,7 @@ def build_camp(larv_params, serialize=0, sim_duration=40 * 365):
                                                                              'Expiration_Period_Exponential': 730},
                                                              blocking_initial_effect=0.9,
                                                              blocking_decay_time_constant=730,
-                                                             killing_initial_effect=0.7,
+                                                             killing_initial_effect=0.39,
                                                              killing_decay_time_constant=1460)
 
 
