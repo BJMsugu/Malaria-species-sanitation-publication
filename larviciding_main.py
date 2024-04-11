@@ -127,6 +127,13 @@ def general_sim(serialization=0, serialized_exp_id=None):
         # add_report_intervention_pop_avg(task, manifest, must_have_intervention='Larvicides')
 
 
+        add_report_vector_genetics(task, manifest, species='arabiensis', include_vector_state = 0,
+                                   stratify_by = 'ALLELE_FREQ')
+
+        add_report_vector_genetics(task, manifest, species='funestus', include_vector_state=0,
+                                   stratify_by='ALLELE_FREQ')
+
+
     else:
         # define our first sweep Sweep Arm
         arm = SweepArm(type=ArmType.cross)

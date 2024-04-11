@@ -174,26 +174,26 @@ def set_param_fn(config):
     config.parameters.Demographics_Filenames = ['single_node_demographics.json']
 
 
-    add_insecticide_resistance(config, manifest, insecticide_name='bti', species='arabiensis',
+    add_insecticide_resistance(config, manifest, insecticide_name='bti', species='funestus',
                                allele_combo=[['X', 'X']], larval_killing=.06, killing=0)
 
+    # add_insecticide_resistance(config, manifest, insecticide_name='Permethrin', species='funestus', ##resistance of funestus against bednet
+    #                            allele_combo=[['X', 'X']])
+    #
+    # add_insecticide_resistance(config, manifest, insecticide_name='Permethrin', species='arabiensis', ##resistance of arabiensis against bednet
+    #                            allele_combo=[['X', 'X']])
+
     add_insecticide_resistance(config, manifest, insecticide_name='Permethrin', species='funestus', ##resistance of funestus against bednet
-                               allele_combo=[['X', 'X']])
+                                   allele_combo=[['X', 'X'], ['a0', 'a1']], killing=1-((1-.443)/2))
+
+    add_insecticide_resistance(config, manifest, insecticide_name='Permethrin', species='funestus', ##resistance of funestus against bednet
+                               allele_combo=[['X', 'X'], ['a1', 'a1']], killing=1-((1-.443)/2))
 
     add_insecticide_resistance(config, manifest, insecticide_name='Permethrin', species='arabiensis', ##resistance of arabiensis against bednet
-                               allele_combo=[['X', 'X']])
+                               allele_combo=[['X', 'X'], ['a0', 'a1']], killing=1-((1-.811)/2))
 
-    # add_insecticide_resistance(config, manifest, insecticide_name='Permethrin', species='funestus', ##resistance of funestus against bednet
-    #                                allele_combo=[['X', 'X'], ['a0', 'a1']], killing=1-((1-.443)/2))
-    #
-    # add_insecticide_resistance(config, manifest, insecticide_name='Permethrin', species='funestus', ##resistance of funestus against bednet
-    #                            allele_combo=[['X', 'X'], ['a1', 'a1']], killing=1-((1-.443)/2))
-    #
-    # add_insecticide_resistance(config, manifest, insecticide_name='Permethrin', species='arabiensis', ##resistance of arabiensis against bednet
-    #                            allele_combo=[['X', 'X'], ['a0', 'a1']], killing=1-((1-.811)/2))
-    #
-    # add_insecticide_resistance(config, manifest, insecticide_name='Permethrin', species='arabiensis', ##resistance of arabiensis against bednet
-    #                            allele_combo=[['X', 'X'], ['a1', 'a1']], killing=1 - ((1 - .811) / 2))
+    add_insecticide_resistance(config, manifest, insecticide_name='Permethrin', species='arabiensis', ##resistance of arabiensis against bednet
+                               allele_combo=[['X', 'X'], ['a1', 'a1']], killing=1-((1-.811)/2))
 
     df = get_ento_values()
 
