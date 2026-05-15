@@ -23,8 +23,9 @@ class VectorStatsAnalyzer(BaseAnalyzer):
 
     def __init__(self, title='idm', tags=None):
         super().__init__(filenames=["output\\ReportVectorStats.csv"])
-        self.tags = ['Baseline', 'Run_Number', 'f2egg_trans', 'f2m_trans', 'female_mortality_modifier']
-        self.channels = ['STATE_ADULT', 'NumInfectousBitesGiven']
+        self.tags = ['Baseline', "Coverage", 'Retreatment_interval', 'Start_Day', 'Campaign duration', 'ITN_Start_Day',
+                     'ITN_coverage', 'Run_Number', 'Larval_Capacity_funestus', 'Larval_Capacity_arabiensis']
+        # self.channels = ['Population', 'Species', 'STATE_ADULT', 'STATE_INFECTIOUS']
         print(title)
 
     def initialize(self):
@@ -46,8 +47,9 @@ class VectorStatsAnalyzer(BaseAnalyzer):
         """
         df = data[self.filenames[0]]
 
-        df = df[['Time', 'STATE_ADULT', 'NumInfectousBitesGiven', # 'HasMicrosporidia-STATE_ADULT', 'NoMicrosporidia-STATE_ADULT'
-                 ]]
+        df = df[['Time', 'Species', 'Population', 'IndoorBitesCount-Infectious', 'OutdoorBitesCount-Infectious']]
+
+        df = df[(df['Time'] > (365 * 3))]
 
         return df
 
@@ -71,19 +73,27 @@ class VectorStatsAnalyzer(BaseAnalyzer):
             # df_final_arab = df_final[df_final["Species"] == "arabiensis"]
             # df_final_fun = df_final[df_final["Species"] == "funestus"]
 
-        # df_final.to_pickle('microsporidia_vector_stats_full.csv')
+        df_final.to_pickle('Vector stats.csv')
 
         groupby_tags = self.tags
-        groupby_tags.remove('Run_Number')
+        # groupby_tags.remove('Run_Number')
 
-        df_allele_final = df_final.groupby(groupby_tags + ['Time'])[self.channels].apply(
-            np.mean).reset_index()
+        df_final2 = df_final.groupby(groupby_tags + ['Time', 'Species'])['Population', 'IndoorBitesCount-Infectious',
+                                                                         'OutdoorBitesCount-Infectious'].mean().reset_index()
 
-        df_allele_final_std = df_final.groupby(groupby_tags + ['Time'])[self.channels].apply(np.std)
-        for c in self.channels:
-            df_allele_final[c+'_std'] = list(df_allele_final_std[c])
+        df_final2.to_csv(os.path.join(output_dir, "Vector stats_final.csv"))
 
-        df_allele_final.to_csv(os.path.join(output_dir, "microsporidia_vector_stats_final.csv"))
+        # groupby_tags = self.tags
+        # groupby_tags.remove('Run_Number')
+        #
+        # df_allele_final = df_final.groupby(groupby_tags + ['Time'])[self.channels].apply(
+        #     np.mean).reset_index()
+        #
+        # df_allele_final_std = df_final.groupby(groupby_tags + ['Time'])[self.channels].apply(np.std)
+        # for c in self.channels:
+        #     df_allele_final[c+'_std'] = list(df_allele_final_std[c])
+        #
+        # df_allele_final.to_csv(os.path.join(output_dir, "microsporidia_vector_stats_final.csv"))
 
 
 if __name__ == '__main__':

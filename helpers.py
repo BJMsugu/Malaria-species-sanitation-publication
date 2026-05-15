@@ -75,17 +75,43 @@ def update_camp_type(simulation, larv_params, serialize=0, sim_duration=40 * 365
 
     build_camp_partial = partial(build_camp, serialize=serialize, sim_duration=sim_duration, larv_params=larv_params)
 
-    # Malaria summary report
-    for startday_summary in (0, 32, 152, 213, 335):
-        add_malaria_summary_report(simulation.task, manifest=manifest, start_day=startday_summary,
+    insecticide_name = simulation.task.config.parameters.Insecticides[0]['Name']
+
+    if insecticide_name == 'bti':
+        # Set the resistance species_id for funestus and arabiensis
+        for resistance in simulation.task.config.parameters.Insecticides[0].Resistances:
+            if larv_params[7] == 'Both species':
+                resistance['Species'] = 'arabiensis'
+                resistance['Killing_Modifier'] = 0
+                resistance['Blocking_Modifier'] = 0
+                resistance['Repelling_Modifier'] = 0
+                resistance['Larval_Killing_Modifier'] = 1
+
+            elif larv_params[7] == 'An. funestus':
+                resistance['Species'] = 'arabiensis'
+                resistance['Killing_Modifier'] = 0
+                resistance['Blocking_Modifier'] = 0
+                resistance['Repelling_Modifier'] = 0
+                resistance['Larval_Killing_Modifier'] = .08
+
+            elif larv_params[7] == 'An. arabiensis':
+                resistance['Species'] = 'funestus'
+                resistance['Killing_Modifier'] = 0
+                resistance['Blocking_Modifier'] = 0
+                resistance['Repelling_Modifier'] = 0
+                resistance['Larval_Killing_Modifier'] = .08
+
+        # Malaria summary report
+        # for startday_summary in (1, 32, 60, 91, 121, 152, 182, 213, 244, 274, 305, 335):
+        add_malaria_summary_report(simulation.task, manifest=manifest, start_day=larv_params[1],
                                    age_bins=[5, 15, 125], reporting_interval=365, filename_suffix='Annual',
-                                   end_day=(6 * 365), max_number_reports=(6 * 365))
+                                   end_day=(8*365), max_number_reports=(8*365))
 
     simulation.task.create_campaign_from_callback(build_camp_partial)
 
     return {"Baseline": larv_params[0], 'Start_Day': larv_params[1], 'Coverage': larv_params[2],
             'Retreatment_interval': larv_params[3], 'Campaign duration': larv_params[4], 'ITN_Start_Day': larv_params[5],
-            'ITN_coverage': larv_params[6]}
+            'ITN_coverage': larv_params[6], 'Target species': larv_params[7]}
 
 
 def build_camp(larv_params, serialize=0, sim_duration=40 * 365):
@@ -98,50 +124,43 @@ def build_camp(larv_params, serialize=0, sim_duration=40 * 365):
     camp.set_schema(manifest.schema_file)
 
     if not serialize:
-        add_treatment_seeking(camp, targets=[{"trigger": "NewClinicalCase", "coverage": 0.8, "agemin": 15,
-                                              "agemax": 70, "seek": 0.4, "rate": 0.3},
-                                             {"trigger": "NewSevereCase", "coverage": 0.8, "seek": 0.6, "rate": 0.5}],
+        add_treatment_seeking(camp, targets=[{"trigger": "NewClinicalCase", "coverage": 0.8, "agemin": 0,
+                                              "agemax": 125, "seek": 0.695, "rate": 0.3},
+                                             {"trigger": "NewSevereCase", "coverage": 0.8, "seek": 0.8, "rate": 0.5}],
                               drug=['Artemether', 'Lumefantrine'],
                               start_day=0,
                               broadcast_event_name='Received_Treatment')
 
         if not larv_params[0]:
             for itndays in range(int(np.ceil(sim_duration / (3 * 365)))):
-                    if itndays == 1:
+                    if itndays > 0:
                         add_scheduled_usage_dependent_bednet(camp, start_day=larv_params[5] + (365 * 3 * itndays),
                                                              demographic_coverage=larv_params[6],
                                                              insecticide='Permethrin',
                                                              discard_config={'Expiration_Period_Distribution':
                                                                                  "EXPONENTIAL_DISTRIBUTION",
                                                                              'Expiration_Period_Exponential': 730},
-                                                             blocking_initial_effect=0.9,
+                                                             blocking_initial_effect=0.95,
                                                              blocking_decay_time_constant=730,
-                                                             killing_initial_effect=0.39,
+                                                             killing_initial_effect=0.7,
                                                              killing_decay_time_constant=1460)
 
+            for days in range((365 * 5), sim_duration, 365):  # I have added this so that larviciding is done every year starting at the fourth  year
+                if days < (365*2)+1
 
-            for days in range((365 * 4), sim_duration, 365):  # I have added this so that larviciding is done every year starting at the fourth  year
                 for i in range(int(np.ceil(larv_params[4] / larv_params[3]))):
-                    if larv_params[3] < 90:
-                        add_larvicide(camp, start_day=larv_params[1] + (i * larv_params[3]) + days,
+                    add_larvicide(camp, start_day=larv_params[1] + (i * larv_params[3]) + days,
                                       spray_coverage=larv_params[2],
-                                      box_duration=2, decay_time_constant=0, killing_effect=.98,
+                                      box_duration=5, decay_time_constant=1, killing_effect=.827,
                                       insecticide="bti")
-                    else:
-                        add_larvicide(camp, start_day=larv_params[1] + (i * larv_params[3]) + days,
-                                      spray_coverage=larv_params[2],
-                                      box_duration=0, decay_time_constant=larv_params[3], killing_effect=.7,
-                                      insecticide="bti")
-
 
     else:
-        add_treatment_seeking(camp, targets=[{"trigger": "NewClinicalCase", "coverage": 0.8, "agemin": 15,
-                                              "agemax": 70, "seek": 0.4, "rate": 0.3},
-                                             {"trigger": "NewSevereCase", "coverage": 0.8, "seek": 0.6, "rate": 0.5}],
+        add_treatment_seeking(camp, targets=[{"trigger": "NewClinicalCase", "coverage": 0.8, "agemin": 0,
+                                              "agemax": 125, "seek": 0.695, "rate": 0.3},
+                                             {"trigger": "NewSevereCase", "coverage": 0.8, "seek": 0.8, "rate": 0.5}],
                               drug=['Artemether', 'Lumefantrine'],
                               start_day=sim_duration - 10 * 365,
-                              broadcast_event_name='Received_Treatment'
-                              )
+                              broadcast_event_name='Received_Treatment')
     return camp
 
 def build_demog():
@@ -156,6 +175,8 @@ def build_demog():
         "/Volumes/My_Space/Work/Github/malaria-larviciding/input_files/single_node_demographics.json")
 
     return demog
+
+
 
 
 def set_param_fn(config):
@@ -174,26 +195,35 @@ def set_param_fn(config):
     config.parameters.Demographics_Filenames = ['single_node_demographics.json']
 
 
-    add_insecticide_resistance(config, manifest, insecticide_name='bti', species='funestus',
-                               allele_combo=[['X', 'X']], larval_killing=.06, killing=0)
+    add_insecticide_resistance(config, manifest, insecticide_name='bti', species='funestus', #Targeting An. arabiensis
+                               allele_combo=[['X', 'X']], larval_killing=0, killing=0)
+
 
     # add_insecticide_resistance(config, manifest, insecticide_name='Permethrin', species='funestus', ##resistance of funestus against bednet
-    #                            allele_combo=[['X', 'X']])
+    #                                allele_combo=[['X', 'X'], ['a0', 'a1']], killing=1-((1-.02)/2))  #### killing=1-((1-.443)/2) values from Pinda
+    #
+    # add_insecticide_resistance(config, manifest, insecticide_name='Permethrin', species='funestus', ##resistance of funestus against bednet
+    #                            allele_combo=[['X', 'X'], ['a1', 'a1']], killing=.02) #### killing=.443 values from Pinda
     #
     # add_insecticide_resistance(config, manifest, insecticide_name='Permethrin', species='arabiensis', ##resistance of arabiensis against bednet
-    #                            allele_combo=[['X', 'X']])
+    #                            allele_combo=[['X', 'X'], ['a0', 'a1']], killing=1-((1-.11)/2)) #### killing=1-((1-.811)/2) values from Pinda
+    #
+    # add_insecticide_resistance(config, manifest, insecticide_name='Permethrin', species='arabiensis', ##resistance of arabiensis against bednet
+    #                            allele_combo=[['X', 'X'], ['a1', 'a1']], killing=.11) #### killing=.811 values from Pinda
+
+
 
     add_insecticide_resistance(config, manifest, insecticide_name='Permethrin', species='funestus', ##resistance of funestus against bednet
-                                   allele_combo=[['X', 'X'], ['a0', 'a1']], killing=1-((1-.443)/2))
+                                   allele_combo=[['X', 'X'], ['a0', 'a1']], killing=1-((1-.811)/2))  #### killing=1-((1-.443)/2) values from Pinda
 
     add_insecticide_resistance(config, manifest, insecticide_name='Permethrin', species='funestus', ##resistance of funestus against bednet
-                               allele_combo=[['X', 'X'], ['a1', 'a1']], killing=1-((1-.443)/2))
+                               allele_combo=[['X', 'X'], ['a1', 'a1']], killing=.811) #### killing=.443 values from Pinda
 
     add_insecticide_resistance(config, manifest, insecticide_name='Permethrin', species='arabiensis', ##resistance of arabiensis against bednet
-                               allele_combo=[['X', 'X'], ['a0', 'a1']], killing=1-((1-.811)/2))
+                               allele_combo=[['X', 'X'], ['a0', 'a1']], killing=1-((1-.811)/2)) #### killing=1-((1-.811)/2) values from Pinda
 
     add_insecticide_resistance(config, manifest, insecticide_name='Permethrin', species='arabiensis', ##resistance of arabiensis against bednet
-                               allele_combo=[['X', 'X'], ['a1', 'a1']], killing=1-((1-.811)/2))
+                               allele_combo=[['X', 'X'], ['a1', 'a1']], killing=.811) #### killing=.811 values from Pinda
 
     df = get_ento_values()
 
@@ -207,14 +237,16 @@ def set_param_fn(config):
                                                                                    121.667, 152.083,
                                                                                    182.5, 212.917, 243.333,
                                                                                    273.75, 304.167, 334.583],
-                                                                         "Values": values})],
-                              overwrite=True)
+                                                                         "Values": values})], overwrite=True)
 
-    vecconf.add_genes_and_alleles(config, manifest, 'funestus', [('a0', .99), ('a1', .01)])
-    vecconf.add_mutation(config, manifest, 'funestus', mutate_from='a0', mutate_to='a1', probability=.001)
+    vecconf.add_genes_and_alleles(config, manifest, 'funestus', [('a0', .925), ('a1', .075)])
+    # vecconf.add_mutation(config, manifest, 'funestus', mutate_from='a0', mutate_to='a1', probability= .00025)
 
     vecconf.set_species_param(config, species='funestus', parameter="Indoor_Feeding_Fraction",
                               value=0.782, overwrite=True)
+
+    vecconf.set_species_param(config, species='funestus', parameter="Anthropophily",
+                              value=0.881, overwrite=True)
 
     vecconf.add_species(config, manifest, species_to_select=["arabiensis"])
     values = list(df['gambiae'])
@@ -226,13 +258,16 @@ def set_param_fn(config):
                                                                                    121.667, 152.083,
                                                                                    182.5, 212.917, 243.333,
                                                                                    273.75, 304.167, 334.583],
-                                                                         "Values": values})],
-                              overwrite=True)
-    vecconf.add_genes_and_alleles(config, manifest, 'arabiensis', [('a0', .99), ('a1', .01)])
-    vecconf.add_mutation(config, manifest, 'arabiensis', mutate_from='a0', mutate_to='a1', probability=.001)
+                                                                         "Values": values})], overwrite=True)
+    vecconf.add_genes_and_alleles(config, manifest, 'arabiensis', [('a0', .875), ('a1', .125)])
+    # vecconf.add_mutation(config, manifest, 'arabiensis', mutate_from='a0', mutate_to='a1', probability= .00025)
 
     vecconf.set_species_param(config, species='arabiensis', parameter="Indoor_Feeding_Fraction",
                               value=0.631, overwrite=True)
+
+    vecconf.set_species_param(config, species='arabiensis', parameter="Anthropophily",
+                              value=0.673, overwrite=True)
+
 
     return config
 

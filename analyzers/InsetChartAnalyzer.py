@@ -24,7 +24,9 @@ class InsetChartAnalyzer(BaseAnalyzer):
     def __init__(self, title='idm', tags=None):
         super().__init__(filenames=["output\\InsetChart.json"])
         self.tags = ['Baseline', "Coverage", 'Retreatment_interval', 'Start_Day', 'Campaign duration', 'ITN_Start_Day',
-                     'ITN_coverage', 'Run_Number', 'Larval_Capacity_funestus', 'Larval_Capacity_arabiensis']
+                     'ITN_coverage', 'Run_Number', 'Larval_Capacity_funestus', 'Larval_Capacity_arabiensis',
+                     'Target species']
+
 
         print(title)
 
@@ -48,9 +50,9 @@ class InsetChartAnalyzer(BaseAnalyzer):
         datatemp = data[self.filenames[0]]
 
         prevalence = datatemp['Channels']['PfHRP2 Prevalence']['Data']
-        human_biting = datatemp['Channels']['Daily Bites per Human']['Data']
-        true_prevalence = datatemp['Channels']['True Prevalence']['Data']
-        adult_vector = datatemp['Channels']['Adult Vectors']['Data']
+        # human_biting = datatemp['Channels']['Daily Bites per Human']['Data']
+        # true_prevalence = datatemp['Channels']['True Prevalence']['Data']
+        # adult_vector = datatemp['Channels']['Adult Vectors']['Data']
         incidence_raw = datatemp['Channels']['New Clinical Cases']['Data']
         incidence = np.array(incidence_raw)
         population = datatemp['Channels']['Statistical Population']['Data']
@@ -59,17 +61,19 @@ class InsetChartAnalyzer(BaseAnalyzer):
         dailyEIR=datatemp['Channels']['Daily EIR']['Data']
         annual_eir = sum(datatemp['Channels']['Daily EIR']['Data'])/(len((datatemp['Channels']['Daily EIR']['Data']))/365)
         elimination = 0
-        if sum(true_prevalence[4*365:5*365]) == 0:
-            elimination = 1
+        # if sum(true_prevalence[4*365:5*365]) == 0:
+        #     elimination = 1
 
-        df_p = pd.DataFrame(list(zip([i for i in range(len(prevalence))], prevalence, true_prevalence, adult_vector,
-                                     human_biting, incidence, dailyEIR)),
-                          columns=['Time', 'RDT Prevalence', 'True Prevalence', 'Adult Vectors',
-                                    'Daily Bites per Human', 'Daily incedence', 'Daily EIR'])
+        df_p = pd.DataFrame(list(zip([i for i in range(len(prevalence))], prevalence, #true_prevalence, adult_vector,
+                                     # human_biting,
+                                     incidence, dailyEIR)),
+                          columns=['Time', 'RDT Prevalence', #'True Prevalence', 'Adult Vectors',
+                                   # 'Daily Bites per Human',
+                                   'Daily incedence', 'Daily EIR'])
         df_i = pd.DataFrame(list(zip([sum(incidence)], [elimination], [annual_eir])),
                           columns=['New Clinical Cases', 'Elimination', 'Annual EIR'])
 
-        # df_p = df_p[df_p['Time'] >= (365 * 3)]  # Intervention started on the end of the third year so filter the data for years of intervention
+        df_p = df_p[(df_p['Time'] >= (365 * 3))] # Intervention started on the end of the third year so filter the data for years of intervention
 
         return df_p, df_i
 
@@ -92,26 +96,32 @@ class InsetChartAnalyzer(BaseAnalyzer):
                 dftemp_incidence[t] = [s.tags[t]] * len(v[1])
             df_prevalence = pd.concat([df_prevalence, dftemp_prev])
             df_incidence = pd.concat([df_incidence, dftemp_incidence])
-        df_prevalence.to_csv(os.path.join(output_dir, "larvicide_prevalence_full.csv"))
-        df_incidence.to_csv(os.path.join(output_dir, "larvicide_incidence_full.csv"))
+        # df_prevalence.to_csv(os.path.join(output_dir, "larvicide_prevalence_full.csv"))
 
-        groupby_tags = self.tags
-        groupby_tags.remove('Run_Number')
-        df_prev_final = df_prevalence.groupby(groupby_tags+['Time'])[['RDT Prevalence', 'True Prevalence', 'Adult Vectors',
-                                                                      'Daily Bites per Human', 'Daily incedence', 'Daily EIR']].apply(
-             np.mean).reset_index()
-        df_prev_final_std = df_prevalence.groupby(groupby_tags + ['Time'])[['RDT Prevalence', 'True Prevalence', 'Adult Vectors',
-                                                                            'Daily Bites per Human', 'Daily incedence', 'Daily EIR']].apply(
-            np.std)
-        for c in ['RDT Prevalence', 'True Prevalence', 'Adult Vectors',  'Daily Bites per Human', 'Daily incedence', 'Daily EIR']:
-            df_prev_final[c + '_std'] = list(df_prev_final_std[c])
-        df_inc_final = df_incidence.groupby(groupby_tags)['New Clinical Cases', 'Elimination', 'Annual EIR'].apply(np.mean).reset_index()
-        df_inc_final['New Clinical Cases_std'] = list(df_incidence.groupby(groupby_tags)['New Clinical Cases'].apply(np.std))
-        df_inc_final['Annual EIR_std'] = list(
-            df_incidence.groupby(groupby_tags)['Annual EIR'].apply(np.std))
+        selected_data = df_prevalence[(df_prevalence['Time'] > (365 * 5)) & (df_prevalence['Time'] <= (365 * 7))]
 
-        df_prev_final.to_csv(os.path.join(output_dir, "larvicide_prevalence.csv"))
-        df_inc_final.to_csv(os.path.join(output_dir, "larvicide_incidence.csv"))
+        selected_data.to_csv(os.path.join(output_dir, "larvicide_prevalence_full.csv"))
+
+
+        # df_incidence.to_csv(os.path.join(output_dir, "larvicide_incidence_full.csv"))
+        #
+        # groupby_tags = self.tags
+        # groupby_tags.remove('Run_Number')
+        # df_prev_final = df_prevalence.groupby(groupby_tags+['Time'])[['RDT Prevalence', 'True Prevalence', 'Adult Vectors',
+        #                                                               'Daily Bites per Human', 'Daily incedence', 'Daily EIR']].apply(
+        #      np.mean).reset_index()
+        # df_prev_final_std = df_prevalence.groupby(groupby_tags + ['Time'])[['RDT Prevalence', 'True Prevalence', 'Adult Vectors',
+        #                                                                     'Daily Bites per Human', 'Daily incedence', 'Daily EIR']].apply(
+        #     np.std)
+        # for c in ['RDT Prevalence', 'True Prevalence', 'Adult Vectors',  'Daily Bites per Human', 'Daily incedence', 'Daily EIR']:
+        #     df_prev_final[c + '_std'] = list(df_prev_final_std[c])
+        # df_inc_final = df_incidence.groupby(groupby_tags)['New Clinical Cases', 'Elimination', 'Annual EIR'].apply(np.mean).reset_index()
+        # df_inc_final['New Clinical Cases_std'] = list(df_incidence.groupby(groupby_tags)['New Clinical Cases'].apply(np.std))
+        # df_inc_final['Annual EIR_std'] = list(
+        #     df_incidence.groupby(groupby_tags)['Annual EIR'].apply(np.std))
+
+        # df_prev_final.to_csv(os.path.join(output_dir, "larvicide_prevalence.csv"))
+        # df_inc_final.to_csv(os.path.join(output_dir, "larvicide_incidence.csv"))
 
 
 if __name__ == '__main__':

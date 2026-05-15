@@ -24,7 +24,8 @@ class SummaryReportAnalyzer(BaseAnalyzer):
     def __init__(self, title='idm', tags=None):
         super().__init__(filenames=["output\\MalariaSummaryReport_Annual.json"])
         self.tags = ['Baseline', "Coverage", 'Retreatment_interval', 'ITN_Start_Day', 'ITN_coverage', 'Start_Day',
-                     'Campaign duration', 'Run_Number', 'Larval_Capacity_funestus', 'Larval_Capacity_arabiensis']
+                     'Campaign duration', 'Run_Number', 'Larval_Capacity_funestus', 'Larval_Capacity_arabiensis',
+                     'Target species']
         self.age_bins = ['5', '15', '125']
         print(title)
 
@@ -78,14 +79,14 @@ class SummaryReportAnalyzer(BaseAnalyzer):
             df = pd.concat([df, dftemp])
         df.to_csv(os.path.join(output_dir, "ITN_larviciding_incidence_all.csv"))
 
-        groupby_tags = self.tags
-        groupby_tags.remove('Run_Number')
-        df_final = df.groupby(groupby_tags+['Year'])[self.age_bins].mean().reset_index()
-        df_final_std = df.groupby(groupby_tags + ['Year'])[self.age_bins].std()
-        for c in self.age_bins:
-            df_final[c + '_std'] = list(df_final_std[c])
+        # groupby_tags = self.tags
+        # groupby_tags.remove('Run_Number')
+        # df_final = df.groupby(groupby_tags+['Year'])[self.age_bins].mean().reset_index()
+        # df_final_std = df.groupby(groupby_tags + ['Year'])[self.age_bins].std()
+        # for c in self.age_bins:
+        #     df_final[c + '_std'] = list(df_final_std[c])
 
-        df_final.to_csv(os.path.join(output_dir, "ITN_larviciding_incidence_means.csv"))
+        # df_final.to_csv(os.path.join(output_dir, "ITN_larviciding_incidence_means.csv"))
 
 
 if __name__ == '__main__':
