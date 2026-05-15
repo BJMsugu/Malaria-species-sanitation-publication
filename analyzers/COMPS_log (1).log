@@ -1,0 +1,860 @@
+05/18 16:44:19 [DEBUG] [8636916352] [COMPS.Data.SerializableEntity] OutputFileMetadata --> {'Id': '_internal_id', 'Length': 'length', 'FriendlyName': 'friendly_name', 'PathFromRoot': 'path_from_root', 'Url': 'url', 'MimeType': 'mime_type'}
+05/18 16:44:19 [DEBUG] [8636916352] [COMPS.Data.SerializableEntity] AssetFile --> {'FileName': 'file_name', 'MD5Checksum': 'md5_checksum', 'Length': 'length', 'Uri': 'uri'}
+05/18 16:44:19 [DEBUG] [8636916352] [COMPS.Data.SerializableEntity] AssetCollectionFile --> {'RelativePath': 'relative_path', 'Tags': 'tags', 'FileName': 'file_name', 'MD5Checksum': 'md5_checksum', 'Length': 'length', 'Uri': 'uri'}
+05/18 16:44:19 [DEBUG] [8636916352] [COMPS.Data.SerializableEntity] AssetCollection --> {'Id': 'id', 'DateCreated': 'date_created', 'Tags': 'tags', 'Assets': 'assets'}
+05/18 16:44:19 [DEBUG] [8636916352] [COMPS.Data.SerializableEntity] Configuration --> {'EnvironmentName': 'environment_name', 'SimulationInputArgs': 'simulation_input_args', 'WorkingDirectoryRoot': 'working_directory_root', 'ExecutablePath': 'executable_path', 'NodeGroupName': 'node_group_name', 'MaximumNumberOfRetries': 'maximum_number_of_retries', 'Priority': 'priority', 'MinCores': 'min_cores', 'MaxCores': 'max_cores', 'Exclusive': 'exclusive', 'AssetCollectionId': 'asset_collection_id'}
+05/18 16:44:19 [DEBUG] [8636916352] [COMPS.Data.SerializableEntity] SimulationFile --> {'FileType': 'file_type', 'Description': 'description', 'FileName': 'file_name', 'MD5Checksum': 'md5_checksum', 'Length': 'length', 'Uri': 'uri'}
+05/18 16:44:19 [DEBUG] [8636916352] [COMPS.Data.SerializableEntity] WorkItemFile --> {'FileType': 'file_type', 'Description': 'description', 'FileName': 'file_name', 'MD5Checksum': 'md5_checksum', 'Length': 'length', 'Uri': 'uri'}
+05/18 16:44:19 [DEBUG] [8636916352] [COMPS.Data.SerializableEntity] HpcJob --> {'Id': '_internal_id', 'JobId': 'job_id', 'JobState': 'job_state', 'Priority': 'priority', 'WorkingDirectory': 'working_directory', 'OutputDirectorySize': 'output_directory_size', 'SubmitTime': 'submit_time', 'StartTime': 'start_time', 'EndTime': 'end_time', 'ErrorMessage': 'error_message', 'Configuration': 'configuration'}
+05/18 16:44:19 [DEBUG] [8636916352] [COMPS.Data.SerializableEntity] Simulation --> {'Id': 'id', 'ExperimentId': 'experiment_id', 'Name': 'name', 'Description': 'description', 'Owner': 'owner', 'DateCreated': 'date_created', 'LastModified': 'last_modified', 'SimulationState': 'state', 'ErrorMessage': 'error_message', 'Tags': 'tags', 'Configuration': 'configuration', 'Files': 'files', 'HPCJobs': 'hpc_jobs'}
+05/18 16:44:19 [DEBUG] [8636916352] [COMPS.Data.SerializableEntity] Experiment --> {'Id': 'id', 'SuiteId': 'suite_id', 'Name': 'name', 'Description': 'description', 'Owner': 'owner', 'DateCreated': 'date_created', 'LastModified': 'last_modified', 'Tags': 'tags', 'Configuration': 'configuration'}
+05/18 16:44:19 [DEBUG] [8636916352] [COMPS.Data.SerializableEntity] Suite --> {'Id': 'id', 'Name': 'name', 'Description': 'description', 'Owner': 'owner', 'DateCreated': 'date_created', 'LastModified': 'last_modified', 'Tags': 'tags', 'Configuration': 'configuration'}
+05/18 16:44:19 [DEBUG] [8636916352] [COMPS.Data.SerializableEntity] WorkItem --> {'Id': 'id', 'Name': 'name', 'Worker': 'worker', 'EnvironmentName': 'environment_name', 'Description': 'description', 'Owner': 'owner', 'DateCreated': 'date_created', 'LastModified': 'last_modified', 'State': 'state', 'ErrorMessage': 'error_message', 'HostName': 'host_name', 'WorkerInstanceId': 'worker_instance_id', 'Priority': 'priority', 'WorkingDirectory': 'working_directory', 'WorkingDirectorySize': 'working_directory_size', 'AssetCollectionId': 'asset_collection_id', 'Tags': 'tags', 'Files': 'files', 'Plugins': 'plugins'}
+05/18 16:44:19 [DEBUG] [8670376576] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:44:20 [DEBUG] [8670376576] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:44:20 [INFO] [8670376576] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:44:20 [DEBUG] [8670376576] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:44:21 [DEBUG] [8608236160] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/99fbfded-8cdf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:44:23 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:44:23 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:44:23 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:44:23 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:44:23 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:44:23 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:44:23 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:44:23 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:44:23 [DEBUG] [8600076928] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/JsmN8An4iEQYl8nlgyS-ulCt2Eo-UxuWQAWV4pqFk-I_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFw5YTZcNzBjXGY4OFw5YTY3MGNmOC04Y2RmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:44:35 [DEBUG] [8600076928] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:44:35 [INFO] [8600076928] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:44:35 [DEBUG] [8600076928] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:44:36 [DEBUG] [8600076928] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/a7fbfded-8cdf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:44:38 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:44:38 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:44:38 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:44:38 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:44:38 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:44:38 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:44:38 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:44:38 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:44:38 [DEBUG] [8600076928] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/p3vackUXgZ..wRRSevGnNCxzuB9RcH8EzObqFlhUeB0_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFxkMjZcNzBjXGY4OFxkMjY3MGNmOC04Y2RmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:44:47 [DEBUG] [8605430400] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:44:47 [INFO] [8605430400] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:44:47 [DEBUG] [8605430400] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:44:49 [DEBUG] [8605430400] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/affbfded-8cdf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:45:02 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:45:02 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:45:02 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:45:02 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:45:02 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:45:02 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:45:02 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:45:02 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:45:02 [DEBUG] [8605430400] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/UBeXwYcGQMgaZXZiBz8YPtJCDsBmykyT0M5OSqzEaT0_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFwxZjZcODBjXGY4OFwxZjY4MGNmOC04Y2RmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:45:09 [DEBUG] [8600076928] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:45:09 [INFO] [8600076928] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:45:09 [DEBUG] [8600076928] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:45:11 [DEBUG] [8600076928] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/eb670cf8-8cdf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:45:12 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:45:12 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:45:12 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:45:12 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:45:12 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:45:12 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:45:12 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:45:12 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:45:12 [DEBUG] [8600076928] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/VlgHw1y6tPVz5n5J4zgFsTJProJ6z9N3PGGjJuo48.Y_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFw0NzZcODBjXGY4OFw0NzY4MGNmOC04Y2RmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:45:17 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:45:17 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:45:17 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Tags,Configurati05/1805/18 16:45:18 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name05/18 16:45:18 [DEBUG] [8605430400] [COM05/18 16:45:20 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/f2670cf8-8cdf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:45:21 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:45:21 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:45:21 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:45:21 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:45:21 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:45:21 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:45:21 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:45:21 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:45:21 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/c4ltqItRaPBWwMyskkbukPj3xJ-4edQKnNvmoDZ8358_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZV05/18 16:45:25 [DEBUG] [8605430400] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:45:25 [INFO] [8605430400] [COMPS.Client] Already logged into https://comps.idmod.org.  Skippi05/18 16:45:28 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:45:28 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:45:28 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:45:30 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/1f6004fe-8cdf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:45:31 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:45:31 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:45:31 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:45:31 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:45:31 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:45:31 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:45:31 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:45:31 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:45:31 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/OsVjFWzSp3vKREzDbtk8mEot-Sspr86hARMOsdcERbw_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZV05/18 16:45:35 [DEBUG] [8605430400] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:45:35 [INFO] [8605430400] [COMPS.Client] Already logged into https://comps.idmod.org.  Skippi05/18 16:45:38 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:45:38 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:45:38 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name05/18 16:45:38 [DEBUG] [8605430400] [COM05/18 16:45:39 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/256004fe-8cdf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:45:40 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:45:40 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:45:40 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:45:40 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:45:40 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:45:40 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:45:40 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:45:40 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:45:40 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/UqBaEz6JM7O7j8mVkSGvzrTkLMxO9ibjnc8bLSf0z-M_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZV05/18 16:45:49 [DEBUG] [8605430400] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:45:49 [INFO] [8605430400] [COMPS.Client] Already logged into https://comps.idmod.org.  Skippi05/18 16:45:52 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:45:52 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:45:52 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:45:54 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/7716f805-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:45:55 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:45:55 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:45:55 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:45:55 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:45:55 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:45:55 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:45:55 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:45:55 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:45:55 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/GuNV9JYA1QT-7OcfXNBpKrfIMbYwXBpTWwwEBJFNy2o_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZV05/18 16:45:59 [DEBUG] [8605430400] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:45:59 [INFO] [8605430400] [COMPS.Client] Already logged into https://comps.idmod.org.  Skippi05/18 16:46:03 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:46:03 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:46:03 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:46:04 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/7f16f805-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:46:06 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:46:06 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:46:06 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:46:06 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:46:06 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:46:06 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:46:06 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:46:06 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:46:06 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/PpJ1TsvFXdjs6lrMM8YBreeai0hQSSlLbhA2lfrxexU_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZV05/18 16:46:08 [DEBUG] [8605430400] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:46:08 [INFO] [8605430400] [COMPS.Client] Already logged into https://comps.idmod.org.  Skippi05/18 16:46:13 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:46:13 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:46:13 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:46:15 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/3d7b430c-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:46:16 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:46:16 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:46:16 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:46:16 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:46:16 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:46:16 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:46:16 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:46:16 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:46:16 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/BxQ9BV1DzDnanvXcTdSicCzw-Te5RpS5fEHsjWnKSNY_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZV05/18 16:46:22 [DEBUG] [8605430400] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:46:22 [INFO] [8605430400] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:46:22 [DEBUG] [8605430400] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:46:23 [DEBUG] [8605430400] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/447b430c-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:46:24 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:46:24 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:46:24 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:46:24 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:46:24 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:46:24 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:46:24 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:46:24 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:46:24 [DEBUG] [8605430400] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/VgGa1r7hkf1E6h5D9WAPdWfHkebpSb7S0GwYlsZvsxc_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFw0MTVcMmUyXDEyOFw0MTUyZTIxMi04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:46:36 [DEBUG] [8605430400] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:46:36 [INFO] [8605430400] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:46:36 [DEBUG] [8605430400] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:46:38 [DEBUG] [8605430400] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/ec7b430c-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:46:39 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:46:39 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:46:39 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:46:39 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:46:39 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:46:39 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:46:39 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:46:39 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:46:39 [DEBUG] [8605430400] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/NMtz.EznVZqYbAIVNfnOnwat09RP8awdrO-5CLQi93Q_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFw2YzVcMmUyXDEyOFw2YzUyZTIxMi04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:46:42 [DEBUG] [8605430400] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:46:42 [INFO] [8605430400] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:46:42 [DEBUG] [8605430400] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:46:43 [DEBUG] [8605430400] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/f07b430c-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:46:44 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:46:44 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:46:44 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:46:44 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:46:44 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:46:44 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:46:44 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:46:44 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:46:44 [DEBUG] [8605430400] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/bsZHoD3x.gQysocmCrQNnrYSwSSXCZ5YdVcWi-XOOC0_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFw3ZDVcMmUyXDEyOFw3ZDUyZTIxMi04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:46:49 [DEBUG] [8605430400] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:46:49 [INFO] [8605430400] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:46:49 [DEBUG] [8605430400] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:46:50 [DEBUG] [8605430400] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/dc52e212-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:46:52 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:46:52 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:46:52 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:46:52 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:46:52 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:46:52 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:46:52 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:46:52 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:46:52 [DEBUG] [8605430400] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/0.TLV9WPypL1N.IIMndzHPS7sovM7NQkMLzqKMufQMM_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFxjZmJcY2U5XDIzOFxjZmJjZTkyMy04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:46:54 [DEBUG] [8605430400] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:46:54 [INFO] [8605430400] [COMPS.Client] Already logged into https://comps.idmod.org.  Skippi05/18 16:46:55 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:46:55 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping lo05/18 16:46:56 [DEBUG] [8605430400] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/e252e212-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:46:57 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:46:57 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [output/ReportVect05/18 16:46:58 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:46:58 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:46:58 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:46:58 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:46:58 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:46:58 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:46:58 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:46:58 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:46:58 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/etbMCff7zQbFBXm0NHfZBeToO4-jyRy7AzYWtn8CcO0_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZV05/18 16:47:01 [DEBUG] [8636916352] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:47:01 [INFO] [8636916352] [COMPS.Client] Already logged into https://comps.idmod.org.  Skippi05/18 16:47:06 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:47:06 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:47:06 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:47:07 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/85eb521a-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:47:08 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:47:08 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:47:08 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:47:08 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:47:08 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:47:08 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:47:08 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:47:08 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:47:08 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/6qddSuy1sla0V9B3uF2pFW87tpbzU9C8opsr2dFA0xc_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZV05/18 16:47:16 [DEBUG] [8608236160] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:47:16 [INFO] [8608236160] [COMPS.Client] Already logged into https://comps.idmod.org.  Skippi05/18 16:47:17 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:47:17 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping lo05/18 16:47:18 [DEBUG] [8608236160] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/8eeb521a-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:47:19 [DEBUG] [8608236160] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:47:19 [DEBUG] [8608236160] [COMPS.Data.AssetManager] adding [output/ReportVect05/18 16:47:20 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:47:20 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:47:20 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:47:20 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:47:20 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:47:20 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:47:20 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:47:20 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:47:20 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/PopEpNiyWwdSHwF1UcJZMZ.7LnBkzi3PPRLqNxsjf6c_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZV05/18 16:47:27 [DEBUG] [8608236160] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:47:27 [INFO] [8608236160] [COMPS.Client] Already logged into https://comps.idmod.org.  Skippi05/18 16:47:30 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:47:30 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:47:30 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:47:31 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/9ceb521a-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:47:33 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:47:33 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:47:33 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:47:33 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:47:33 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:47:33 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:47:33 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:47:33 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:47:33 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/Cwh-YVbzrgIV-8yKUV2c6.jc-MJLV8dAcQ19PaVp-dA_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZV05/18 16:47:33 [DEBUG] [8636916352] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:47:33 [INFO] [8636916352] [COMPS.Client] Already logged into https://comps.idmod.org.  Skippi05/18 16:47:39 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:47:39 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:47:39 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:47:41 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/a4eb521a-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:47:42 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:47:42 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:47:42 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:47:42 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:47:42 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:47:42 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:47:42 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:47:42 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:47:42 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/e1v9z8NEARdzbK0f8f-NK706WHTE-bxtymd8reprstg_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZV05/18 16:47:42 [DEBUG] [8636916352] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:47:42 [INFO] [8636916352] [COMPS.Client] Already logged into https://comps.idmod.org.  Skippi05/18 16:47:46 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:47:46 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:47:46 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:47:47 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/bcbce923-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:47:49 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:47:49 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:47:49 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:47:49 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:47:49 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:47:49 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:47:49 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:47:49 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:47:49 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/riJG5fWFyxVHS1LAyWGoD3dHiuw3hlwPWjLZZi2RF0U_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZV05/18 16:47:51 [DEBUG] [8636916352] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:47:51 [INFO] [8636916352] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:47:51 [DEBUG] [8636916352] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:47:53 [DEBUG] [8636916352] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/c2bce923-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:47:54 [DEBUG] [8636916352] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:47:54 [DEBUG] [8636916352] [COMPS.Data.AssetManager] adding [output/ReportVect05/18 16:47:54 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:47:54 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:47:54 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:47:54 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:47:54 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:47:54 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:47:54 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:47:54 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:47:54 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/Q6Z5Ge8GVHWNzk3vjyXA7pIUT0WEp9BIVXEPnBljq1E_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZV05/18 16:48:01 [DEBUG] [8636916352] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:48:01 [INFO] [8636916352] [COMPS.Client] Already logged into https://comps.idmod.org.  Skippi05/18 16:48:04 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:48:04 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:48:04 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:48:06 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/d8bce923-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:48:07 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:48:07 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:48:07 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:48:07 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:48:07 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:48:07 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:48:07 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:48:07 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:48:07 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/0oxNxtJqZqFvtNA.WCbpSfarh31Xn7J9A91phII6eMk_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFxmYzJcZjExXDJhOFxmYzJmMTEyYS04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:48:18 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:48:18 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:48:18 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:48:19 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/f6bce923-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:48:21 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:48:21 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:48:21 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:48:21 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:48:21 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:48:21 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:48:21 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:48:21 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:48:21 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/v05fqLW1YgPr82PTmIvERzWIZWUr26Ed1SmOFVP3A4M_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFwyMjNcMDExXDJhOFwyMjMwMTEyYS04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:48:32 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:48:32 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:48:32 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Tags,Configuration'}
+05/18 16:48:34 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:48:35 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/5030112a-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:48:37 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:48:37 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:48:37 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:48:37 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:48:37 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:48:37 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:48:37 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:48:37 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:48:37 [DEBUG] [8659649152] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/9FSSGoaccDHs6VIEJ71ujpSa5zPG5EmGQNMbAvzFQDk_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFw3OGZcNGU2XDNmOFw3OGY0ZTYzZi04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:48:45 [DEBUG] [8608236160] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:48:45 [INFO] [8608236160] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:48:45 [DEBUG] [8608236160] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:48:47 [DEBUG] [8608236160] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/5930112a-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:48:48 [DEBUG] [8608236160] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:48:48 [DEBUG] [8608236160] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:48:48 [DEBUG] [8608236160] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:48:48 [DEBUG] [8608236160] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:48:48 [DEBUG] [8608236160] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:48:48 [DEBUG] [8608236160] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:48:48 [DEBUG] [8608236160] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:48:48 [DEBUG] [8608236160] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:48:48 [DEBUG] [8608236160] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/8KNXfCu0Ha2-QI0yhVZqGg9HrfAJ..HWXAGDktRs-rk_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFw5N2ZcNGU2XDNmOFw5N2Y0ZTYzZi04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:48:55 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:48:55 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:48:55 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:48:56 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/9718b430-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:48:58 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:48:58 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:48:58 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:48:58 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:48:58 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:48:58 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:48:58 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:48:58 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:48:58 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/db-Clv33lph4I3HQWg8Edh8pjG3QhT4oQVn24wXXL6M_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFxiYmZcNGU2XDNmOFxiYmY0ZTYzZi04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:49:06 [DEBUG] [8659649152] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:49:06 [INFO] [8659649152] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:49:06 [DEBUG] [8659649152] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:49:08 [DEBUG] [8659649152] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/9e18b430-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:49:10 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:49:10 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:49:10 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:49:10 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:49:10 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:49:10 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:49:10 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:49:10 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:49:10 [DEBUG] [8659649152] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/30RnKrIbJAMefXCu12ZfNTX.sBX2zfUYOECe4Gm3iZA_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFxkNWZcNGU2XDNmOFxkNWY0ZTYzZi04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:49:19 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:49:19 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:49:19 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:49:20 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/a918b430-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:49:22 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:49:22 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:49:22 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:49:22 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:49:22 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:49:22 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:49:22 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:49:22 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:49:22 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/sgJMl4LDKrijjMYcRwKfEiHxzxBjuxaO.0uU3VK0n0M_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZV05/18 16:49:23 [DEBUG] [8670376576] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:49:23 [INFO] [8670376576] [COMPS.Client] Already logged into https://comps.idmod.org.  Skippi05/18 16:49:31 [DEBUG] [8659649152] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:49:31 [INFO] [8659649152] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:49:31 [DEBUG] [8659649152] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:49:32 [DEBUG] [8659649152] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/b218b430-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:49:33 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:49:33 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:49:33 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:49:33 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:49:33 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:49:33 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:49:33 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:49:33 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:49:33 [DEBUG] [8659649152] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/Lp4vsrCsZvpdEof-7OvwU4YjS.fdTFlhysA3hnUpbUU_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZV05/18 16:49:37 [DEBUG] [8670376576] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:49:37 [INFO] [8670376576] [COMPS.Client] Already logged into https://comps.idmod.org.  Skippi05/18 16:49:41 [DEBUG] [8659649152] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:49:41 [INFO] [8659649152] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:49:41 [DEBUG] [8659649152] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:49:42 [DEBUG] [8659649152] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/bfc9b639-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:49:43 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:49:43 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:49:43 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:49:43 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:49:43 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:49:43 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:49:43 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:49:43 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:49:43 [DEBUG] [8659649152] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/dfBWIV0E-HKf1Klufa7xcz4HwGmrMCH72FzxQTOhZMg_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZV05/18 16:49:49 [DEBUG] [8670376576] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:49:49 [INFO] [8670376576] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:49:49 [DEBUG] [8670376576] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:49:50 [DEBUG] [8670376576] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/c6c9b639-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:49:51 [DEBUG] [8670376576] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:49:51 [DEBUG] [8670376576] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:49:51 [DEBUG] [8670376576] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:49:51 [DEBUG] [8670376576] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:49:51 [DEBUG] [8670376576] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:49:51 [DEBUG] [8670376576] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:49:51 [DEBUG] [8670376576] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:49:51 [DEBUG] [8670376576] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:49:51 [DEBUG] [8670376576] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/HqOcXmvh4vXG31zdFKK6-seypch6YvB.p0MO8FOI2kI_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFw2N2ZcNWU2XDNmOFw2N2Y1ZTYzZi04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:50:00 [DEBUG] [8670376576] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:50:00 [INFO] [8670376576] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:50:00 [DEBUG] [8670376576] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:50:08 [DEBUG] [8670376576] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/d1c9b639-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:50:09 [DEBUG] [8670376576] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:50:09 [DEBUG] [8670376576] [COMPS.Data.AssetManager] adding [output/ReportVect05/18 16:50:13 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:50:13 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:50:13 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:50:13 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:50:13 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:50:13 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:50:13 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:50:13 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:50:13 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/ym35iWGOsBtTT8wM.6gxhPQNtOJLsAbzSVFirAtIdqs_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFxhMmZcNWU2XDNmOFxhMmY1ZTYzZi04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:50:25 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:50:25 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:50:25 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:50:26 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/e0f5e63f-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:50:29 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:50:29 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:50:29 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:50:29 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:50:29 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:50:29 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:50:29 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:50:29 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:50:29 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/mAabtLfZ5GPEIucFpLSuAVunY5MnS93K5j-xZF9jy2Q_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFwxMDdcYmEzXDRmOFwxMDdiYTM0Zi04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:50:44 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:50:44 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:50:44 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:50:46 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/f6f5e63f-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:50:47 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:50:47 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:50:47 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:50:47 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:50:47 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:50:47 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:50:47 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:50:47 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:50:47 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/qk6zoAtvntBn9RB0rGURwj5fg7yWzAe8JOrOB4GnPEk_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFwzYTdcYmEzXDRmOFwzYTdiYTM0Zi04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:51:05 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:51:05 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:51:05 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:51:06 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/3b73e845-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:51:08 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:51:08 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVect05/18 16:51:08 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:51:08 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:51:08 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:51:08 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:51:08 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:51:08 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:51:08 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:51:08 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:51:08 [DEBUG] [8659649152] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/liMS3TFXKa4JxzkZCYHI.p3ddAL8u4fGK06ETAbafq4_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZV05/18 16:51:24 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:51:24 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:51:24 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:51:25 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/4173e845-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:51:26 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:51:26 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:51:26 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:51:26 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:51:26 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:51:26 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:51:26 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:51:26 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:51:26 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/8-GzPruSxe2QZ9ZpPeLadR2mZcRw-Z-bqtyC47JkD3Y_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFwwNmNcNTlkXDU1OFwwNmM1OWQ1NS04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:51:29 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:51:29 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:51:29 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:51:31 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/4873e845-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:51:32 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:51:32 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:51:32 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:51:32 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:51:32 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:51:32 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:51:32 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:51:32 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:51:32 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/nM3lCJkK4xMlwX0hWfS8uPQlOFMDVd2B9dK.mrC9zI0_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFwxNGNcNTlkXDU1OFwxNGM1OWQ1NS04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:51:41 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:51:41 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:51:41 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:51:42 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/5173e845-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:51:43 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:51:43 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:51:43 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:51:43 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:51:43 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:51:43 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:51:43 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:51:43 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:51:43 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/4b3A0djG2hyIRf5SIKIsBEjuI09SKtU7J2YCi-jFP2s_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFw0ZGNcNTlkXDU1OFw0ZGM1OWQ1NS04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:51:49 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:51:49 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:51:49 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:51:50 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/5773e845-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:51:51 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:51:51 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:51:51 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:51:51 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:51:51 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:51:51 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:51:51 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:51:51 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:51:51 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/kdAn3yhAiBUlXLaBOM0GBT9kOUlmS3B9rFPqtsENWxE_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFw2NGNcNTlkXDU1OFw2NGM1OWQ1NS04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:51:59 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:51:59 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:51:59 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:52:00 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/027ba34f-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:52:02 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:52:02 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:52:02 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:52:02 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:52:02 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:52:02 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:52:02 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:52:02 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:52:02 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/518v.3ZsPBe9jVnsxMi9GumfAkNsHEPcYrfS3dDTBsI_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZV05/18 16:52:06 [DEBUG] [8670376576] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:52:06 [INFO] [8670376576] [COMPS.Client] Already logged into https://comps.idmod.org.  Skippi05/18 16:52:09 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:52:09 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:52:09 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:52:11 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/0c7ba34f-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:52:12 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:52:12 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:52:12 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:52:12 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:52:12 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:52:12 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:52:12 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:52:12 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:52:12 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/VNnZU27ezTZSpg3M0UIajPjZw8X0AdwLCC523LOblSo_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZV05/18 16:52:18 [DEBUG] [8670376576] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:52:18 [INFO] [8670376576] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:52:18 [DEBUG] [8670376576] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:52:20 [DEBUG] [8670376576] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/1c7ba34f-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:52:21 [DEBUG] [8670376576] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:52:21 [DEBUG] [8670376576] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:52:21 [DEBUG] [8670376576] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:52:21 [DEBUG] [8670376576] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:52:21 [DEBUG] [8670376576] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:52:21 [DEBUG] [8670376576] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:52:21 [DEBUG] [8670376576] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:52:21 [DEBUG] [8670376576] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:52:21 [DEBUG] [8670376576] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/WT4V1xKtkTWQ6PT.YYq5534APU3RpXNE5EWjvG00ICs_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFxmZWNcNTlkXDU1OFxmZWM1OWQ1NS04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:52:24 [DEBUG] [8670376576] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:52:24 [INFO] [8670376576] [COMPS.Client] Already logged into https://comps.idmod.org.  Skippi05/18 16:52:35 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:52:35 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:52:35 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:52:36 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/3ec69d55-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:52:38 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:52:38 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:52:38 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:52:38 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:52:38 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:52:38 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:52:38 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:52:38 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:52:38 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/j7NRWAGPe.zypgJvuv4tiNpq1ITxYSWNfZtaPQQK3eQ_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZV05/18 16:52:38 [DEBUG] [8670376576] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:52:38 [INFO] [8670376576] [COMPS.Client] Already logged into https://comps.idmod.org.  Skippi05/18 16:52:43 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:52:43 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:52:43 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Tags,Configuration'}
+05/18 16:52:45 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:52:46 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/45c69d55-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:52:47 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:52:47 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:52:47 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:52:47 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:52:47 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:52:47 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:52:47 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:52:47 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:505/18 16:52:54 [DEBUG] [8670376576] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:52:54 [INFO] [8670376576] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:52:54 [DEBUG] [8670376576] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configurati05/18 16:52:58 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:52:58 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:52:58 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:52:59 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/9e7af75b-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:53:00 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:53:00 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:53:00 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:53:00 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:53:00 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:53:00 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:53:00 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:53:00 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:505/18 16:53:01 [DEBUG] [8670376576] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:53:01 [INFO] [8670376576] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:53:01 [DEBUG] [8670376576] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configurati05/18 16:53:10 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:53:10 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:53:10 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:53:12 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/a87af75b-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:53:14 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:53:14 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:53:14 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:53:14 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:53:14 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:53:14 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:53:14 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:53:14 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:53:14 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/fbloqQVHnp76KYVD9la835gwonkGAzybHWmyGOVdYAo_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFxjNjFcNTcwXDZhOFxjNjE1NzA2YS04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:53:21 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:53:21 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:53:21 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:53:22 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/55923a64-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:53:23 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:53:23 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:53:23 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:53:23 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:53:23 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:53:23 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:53:23 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:53:23 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:53:23 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/ZJC-umDcnIYZtVmF8xktwjVsswb3lJq1nfz-T7E1SiQ_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFxmZDFcNTcwXDZhOFxmZDE1NzA2YS04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:53:29 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:53:29 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:53:29 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:53:30 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/5c923a64-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:53:32 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:53:32 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:53:32 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:53:32 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:53:32 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:53:32 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:53:32 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:53:32 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:53:32 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/AKg2cISmcMPKGbkmY3.IuUxdDPVNXB4xe8ujvoGg1o0_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFwxODFcNjcwXDZhOFwxODE2NzA2YS04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:53:41 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:53:41 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:53:41 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:53:42 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/66923a64-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:53:44 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:53:44 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:53:44 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:53:44 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:53:44 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:53:44 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:53:44 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:53:44 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:53:44 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/BVLUknCuh9sJ6aDFvM9XQou8n60m6vyUy6OAop3n7BY_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFw0MjFcNjcwXDZhOFw0MjE2NzA2YS04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:53:50 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:53:50 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:53:50 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:53:52 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/6e923a64-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:53:53 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:53:53 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:53:53 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:53:53 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:53:53 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:53:53 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:53:53 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:53:53 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:53:53 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/ut.HdHVf2yDQ0P0fxLsPKxEIc5QXnNwk4nSO8Ec2-aE_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFw3YjFcNjcwXDZhOFw3YjE2NzA2YS04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:54:05 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:54:05 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:54:05 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:54:07 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/e815706a-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:54:08 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:54:08 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:54:08 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:54:08 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:54:08 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:54:08 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:54:08 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:54:08 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:54:08 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/nEg7-fyeSNvHPHqLAZPRFd2JArZKf4DXcPwSllEtAvs_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFw0Y2VcZjE2XDgyOFw0Y2VmMTY4Mi04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:54:23 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:54:23 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:54:23 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:54:24 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/30925d71-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:54:25 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:54:25 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:54:25 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:54:25 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:54:25 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:54:25 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:54:25 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:54:25 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:54:25 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/iNLkn8eIUmUOXQOAk2WNYBkwuo3RITHmYyoQBfFd3.A_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFw3Y2VcZjE2XDgyOFw3Y2VmMTY4Mi04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:54:35 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:54:35 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:54:35 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:54:36 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/3d925d71-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:54:38 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:54:38 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:54:38 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:54:38 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:54:38 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:54:38 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:54:38 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:54:38 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:54:38 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/5.FJx9Z0gEl79rfs6n.d2TSFzHClU3Yfflj9gJ7jvgE_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFw5YmVcZjE2XDgyOFw5YmVmMTY4Mi04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:54:43 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:54:43 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:54:43 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:54:44 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/43925d71-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:54:46 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:54:46 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:54:46 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:54:46 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:54:46 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:54:46 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:54:46 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:54:46 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:54:46 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/BKJOBhbQhKbTsYN.KDVdOlESG3GaSkEN1Y0K0AOIVJs_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFxiNGVcZjE2XDgyOFxiNGVmMTY4Mi04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:54:53 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:54:53 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:54:53 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:54:55 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/4a925d71-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:54:56 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:54:56 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:54:56 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:54:56 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:54:56 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:54:56 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:54:56 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:54:56 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:54:56 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/6BN8TEzgjUbj-KsWO6Qq0I-xp7p2P5YG8yHVpGF1wzY_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFxjZmVcZjE2XDgyOFxjZmVmMTY4Mi04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:55:05 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:55:05 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:55:05 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:55:13 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/52925d71-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:55:14 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:55:14 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:55:14 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:55:14 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:55:14 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:55:14 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:55:14 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:55:14 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:55:14 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/gpoSoALzR.5869Po-xoRkvXB4zmED6.6UDHtAFNWRxc_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFwwNmZcMDE2XDgyOFwwNmYwMTY4Mi04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:55:19 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:55:19 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:55:19 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:55:20 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/64cb697b-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:55:22 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:55:22 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:55:22 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:55:22 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:55:22 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:55:22 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:55:22 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:55:22 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:55:22 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/bGlsOuZPnB8tRkXjtc5cWfwOr7uZZ7Ve00mAowEDlsc_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFwwZmZcMDE2XDgyOFwwZmYwMTY4Mi04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:55:28 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:55:28 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:55:28 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:55:30 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/6dcb697b-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:55:31 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:55:31 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:55:31 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:55:31 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:55:31 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:55:31 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:55:31 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:55:31 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:55:31 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/wk5tsoPkrkqkeKNry-AUV3X0D5PoHCPtRkrLH..rjp4_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZV05/18 16:55:32 [DEBUG] [8608236160] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:55:32 [INFO] [8608236160] [COMPS.Client] Already logged into https://comps.idmod.org.  Skippi05/18 16:55:39 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:55:39 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:55:39 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:55:40 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/75cb697b-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:55:42 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:55:42 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:55:42 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:55:42 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:55:42 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:55:42 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:55:42 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:55:42 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:55:42 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/.WSw7Job4Bjd-1wmbJfOJXNfuqj6F5.ganQ30dp9GvI_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZV05/18 16:55:45 [DEBUG] [8670376576] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:55:45 [INFO] [8670376576] [COMPS.Client] Already logged into https://comps.idmod.org.  Skippi05/18 16:55:50 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:55:50 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:55:50 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Tags,Configuration'}
+05/18 16:55:52 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:55:57 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/7dcb697b-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:55:58 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:55:58 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:55:58 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:55:58 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:55:58 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:55:58 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:55:58 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:55:58 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:505/18 16:55:58 [DEBUG] [8670376576] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:55:58 [INFO] [8670376576] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:55:58 [DEBUG] [8670376576] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configurati05/18 16:56:07 [DEBUG] [8672588416] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:56:07 [INFO] [8672588416] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:56:07 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:56:08 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/87cb697b-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:56:10 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:56:10 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:56:10 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:56:10 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:56:10 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:56:10 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:56:10 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:56:10 [DEBUG] [8672588416] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:56:10 [DEBUG] [8672588416] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/cyz6WRB6wGRqtXPkh0bIIk9o0NcodUpqIu6vhcGyFu8_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFw5Y2ZcMDE2XDgyOFw5Y2YwMTY4Mi04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+ng lo05/18 16:56:04 [DEBUG] [8636916352] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/85cb697b-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:56:05 [DEBUG] [8636916352] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:56:05 [DEBUG] [8636916352] [COMPS.Data.AssetManager] adding [output/ReportVect05/18 16:56:06 [DEBUG] [8608236160] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:56:06 [DEBUG] [8608236160] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:56:06 [DEBUG] [8608236160] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:56:06 [DEBUG] [8608236160] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:56:06 [DEBUG] [8608236160] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:56:06 [DEBUG] [8608236160] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:56:06 [DEBUG] [8608236160] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:56:06 [DEBUG] [8608236160] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:56:06 [DEBUG] [8608236160] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/nAZ5ZN1WKJdk82h9yz.7Rb7vy2YSzfy8MziT27SL7.0_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFw5NmZcMDE2XDgyOFw5NmYwMTY4Mi04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+xwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFw4ZmZcMDE2XDgyOFw4ZmYwMTY4Mi04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+ng login.
+05/18 16:56:02 [DEBUG] [8659649152] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:56:04 [DEBUG] [8659649152] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/83cb697b-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:56:05 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:56:05 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:56:05 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:56:05 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:56:05 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:56:05 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:56:05 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:56:05 [DEBUG] [8659649152] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:56:05 [DEBUG] [8659649152] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/23r5ywI-.huWddjDW411Nb6RMuF5vZWAk5toqYevYBw_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFw4YmZcMDE2XDgyOFw4YmYwMTY4Mi04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:56:01 [DEBUG] [8605430400] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:56:01 [INFO] [8605430400] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:56:01 [DEBUG] [8605430400] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:56:02 [DEBUG] [8605430400] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/82cb697b-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:56:04 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:56:04 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:56:04 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:56:04 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:56:04 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:56:04 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:56:04 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:56:04 [DEBUG] [8605430400] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:56:04 [DEBUG] [8605430400] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/iA2VaEhnbxnRrBeVmUEn7cNLS7CQxN8Y5AxpzrhUWu8_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFw4N2ZcMDE2XDgyOFw4N2YwMTY4Mi04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:56:00 [DEBUG] [8600076928] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:56:00 [INFO] [8600076928] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.
+05/18 16:56:00 [DEBUG] [8600076928] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/api/Experiments/f36d11e6-8cdf-eb11-a9ec-b88303911bc1 {'fields': 'Id,Name,SuiteId', 'children': 'Configuration'}
+05/18 16:56:01 [DEBUG] [8600076928] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/Simulations/81cb697b-8ddf-eb11-a9ec-b88303911bc1/Output {'flatten': 1}
+05/18 16:56:03 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [output/InsetChart.json -> InsetChart.json] to map
+05/18 16:56:03 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [output/ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv -> ReportVectorGenetics_gambiae_Female_ALLELE_FREQ.csv] to map
+05/18 16:56:03 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [campaign.json -> campaign.json] to map
+05/18 16:56:03 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [custom_reports.json -> custom_reports.json] to map
+05/18 16:56:03 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [my_config.json -> my_config.json] to map
+05/18 16:56:03 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [status.txt -> status.txt] to map
+05/18 16:56:03 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [stderr.txt -> stderr.txt] to map
+05/18 16:56:03 [DEBUG] [8600076928] [COMPS.Data.AssetManager] adding [stdout.txt -> stdout.txt] to map
+05/18 16:56:03 [DEBUG] [8600076928] [COMPS.Client] REQUEST -> GET https://comps.idmod.org/asset/download/P2HUdkTHwx6NzMnrMK-Akz03Z63caY427S6leyGbxB8_/UmVzZXJ2ZWRGb3JGdXR1cmVVc2U_/XFxpbnRlcm5hbC5pZG0uY3RyXElETTJcaG9tZVxwc2VsdmFyYWpcb3V0cHV0XHNwb3Jvem9pdGVfZGVsYXlfZ2VuZV9kcml2ZV9MQ19zd2VlXzIwMjEwNzA4XzAxMzYyMFw4M2ZcMDE2XDgyOFw4M2YwMTY4Mi04ZGRmLWViMTEtYTllYy1iODgzMDM5MTFiYzFcb3V0cHV0XEluc2V0Q2hhcnQuanNvbg__/InsetChart.json
+05/18 16:56:18 [DEBUG] [8600076928] [COMPS.Client] Parsed login host: ('https', 'comps.idmod.org', None)
+05/18 16:56:18 [INFO] [8600076928] [COMPS.Client] Already logged into https://comps.idmod.org.  Skipping login.

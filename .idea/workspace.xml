@@ -5,21 +5,24 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="918fc308-3bc6-4666-aa69-fe31a30f33ef" name="Changes" comment="Fourth pipeline">
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/COMPS_ID" beforeDir="false" afterPath="$PROJECT_DIR$/COMPS_ID" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/COMPS_log.log" beforeDir="false" afterPath="$PROJECT_DIR$/COMPS_log.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/analyzers/COMPS_log.log" beforeDir="false" afterPath="$PROJECT_DIR$/analyzers/COMPS_log.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/analyzers/InsetChartAnalyzer.py" beforeDir="false" afterPath="$PROJECT_DIR$/analyzers/InsetChartAnalyzer.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/analyzers/SummaryReportAnalyzer.py" beforeDir="false" afterPath="$PROJECT_DIR$/analyzers/SummaryReportAnalyzer.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/analyzers/VectorStatsAnalyzer.py" beforeDir="false" afterPath="$PROJECT_DIR$/analyzers/VectorStatsAnalyzer.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/analyzers/idmtools.log" beforeDir="false" afterPath="$PROJECT_DIR$/analyzers/idmtools.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/helpers.py" beforeDir="false" afterPath="$PROJECT_DIR$/helpers.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/idmtools.ini" beforeDir="false" afterPath="$PROJECT_DIR$/idmtools.ini" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/idmtools.log" beforeDir="false" afterPath="$PROJECT_DIR$/idmtools.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/larviciding_main.py" beforeDir="false" afterPath="$PROJECT_DIR$/larviciding_main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/params.py" beforeDir="false" afterPath="$PROJECT_DIR$/params.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run_ssmt_analysis.py" beforeDir="false" afterPath="$PROJECT_DIR$/run_ssmt_analysis.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_parsing/An. arabiensis per village.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_parsing/An. funestus per village.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_parsing/Biting rates of An. arabiensis from Halfan's data.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_parsing/Biting rates of An. arabiensis from Kaindoa's data.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_parsing/Biting rates of An. arabiensis from both Halfan's and Kaindoa's data.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_parsing/Biting rates of An. funestus and An. arabiensis from Halfan's data.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_parsing/Biting rates of An. funestus and An. arabiensis from Kaindoa's data.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_parsing/Biting rates of An. funestus from Halfan's data.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_parsing/Biting rates of An. funestus from Kaindoa's data.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_parsing/Biting rates of An. funestus from both Halfan's and Kaindoa's data.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_parsing/HBR, SR, EIR of An. funestus and An. arabiensis from Kaindoa's data.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_parsing/Halfan_Dataset.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_parsing/Kaindoa_Dataset aggreagates.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_parsing/Kaindoa_Dataset.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_parsing/exercise_ploting.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/input_files/single_node_demographics.json" beforeDir="false" afterPath="$PROJECT_DIR$/input_files/single_node_demographics.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
