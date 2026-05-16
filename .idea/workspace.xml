@@ -4,25 +4,10 @@
     <option name="SCOPE_TYPE" value="3" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="918fc308-3bc6-4666-aa69-fe31a30f33ef" name="Changes" comment="Fourth pipeline">
+    <list default="true" id="918fc308-3bc6-4666-aa69-fe31a30f33ef" name="Changes" comment="Fifth pipeline">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data_parsing/An. arabiensis per village.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data_parsing/An. funestus per village.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data_parsing/Biting rates of An. arabiensis from Halfan's data.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data_parsing/Biting rates of An. arabiensis from Kaindoa's data.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data_parsing/Biting rates of An. arabiensis from both Halfan's and Kaindoa's data.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data_parsing/Biting rates of An. funestus and An. arabiensis from Halfan's data.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data_parsing/Biting rates of An. funestus and An. arabiensis from Kaindoa's data.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data_parsing/Biting rates of An. funestus from Halfan's data.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data_parsing/Biting rates of An. funestus from Kaindoa's data.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data_parsing/Biting rates of An. funestus from both Halfan's and Kaindoa's data.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data_parsing/HBR, SR, EIR of An. funestus and An. arabiensis from Kaindoa's data.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data_parsing/Halfan_Dataset.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data_parsing/Kaindoa_Dataset aggreagates.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data_parsing/Kaindoa_Dataset.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data_parsing/exercise_ploting.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/input_files/single_node_demographics.json" beforeDir="false" afterPath="$PROJECT_DIR$/input_files/single_node_demographics.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotting/Fig 6 sepBase starttimes different - Impact of Combined ITN and Larviciding Interventions.svg" beforeDir="false" afterPath="$PROJECT_DIR$/plotting/Fig 6 sepBase starttimes different - Impact of Combined ITN and Larviciding Interventions.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotting/Figure 6 and 7.py" beforeDir="false" afterPath="$PROJECT_DIR$/plotting/Figure 6 and 7.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
