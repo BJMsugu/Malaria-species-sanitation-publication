@@ -6,8 +6,30 @@
   <component name="ChangeListManager">
     <list default="true" id="918fc308-3bc6-4666-aa69-fe31a30f33ef" name="Changes" comment="Fifth pipeline">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/plotting/Fig 6 sepBase starttimes different - Impact of Combined ITN and Larviciding Interventions.svg" beforeDir="false" afterPath="$PROJECT_DIR$/plotting/Fig 6 sepBase starttimes different - Impact of Combined ITN and Larviciding Interventions.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotting/Fig 6 sepBase starttimes different - Impact of Combined ITN and Larviciding Interventions.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotting/Fig 6.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotting/Figure 6 - Compares two larviciding strategies modified.py" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/plotting/Figure 6 and 7.py" beforeDir="false" afterPath="$PROJECT_DIR$/plotting/Figure 6 and 7.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotting/Figure 6 modified.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotting/Find baseline by species.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotting/Find baseline.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotting/Supplementary fig S1.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotting/WaningEffect_data_Bac.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotting/check.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotting/comparisons incidence.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotting/comparisons.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotting/eir_inc_ITNssameBase_mean.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotting/eir_inc_ITNssepBase_mean.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotting/eir_inc_reduction.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotting/eir_inc_reduction_mean2.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotting/find base line by species.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotting/find baseline.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotting/incidence.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotting/plot_eir.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotting/plot_eir_reduction.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotting/plot_incidence.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotting/plot_prevalence.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotting/reduce data.py" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -442,21 +464,6 @@
           <option name="timeStamp" value="223" />
         </line-breakpoint>
         <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
-          <url>file://$PROJECT_DIR$/plotting/find baseline.py</url>
-          <line>56</line>
-          <option name="timeStamp" value="469" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
-          <url>file://$PROJECT_DIR$/plotting/reduce data.py</url>
-          <line>31</line>
-          <option name="timeStamp" value="496" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
-          <url>file://$PROJECT_DIR$/plotting/reduce data.py</url>
-          <line>22</line>
-          <option name="timeStamp" value="498" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
           <url>file://$PROJECT_DIR$/plotting/Other analysis/Figure 4 modified.py</url>
           <line>296</line>
           <option name="timeStamp" value="516" />
@@ -495,11 +502,6 @@
           <url>file://$PROJECT_DIR$/plotting/Figure 6 and 7.py</url>
           <line>147</line>
           <option name="timeStamp" value="599" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
-          <url>file://$PROJECT_DIR$/plotting/Figure 6 modified.py</url>
-          <line>48</line>
-          <option name="timeStamp" value="604" />
         </line-breakpoint>
       </breakpoints>
       <default-breakpoints>

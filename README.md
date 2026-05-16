@@ -10,3 +10,4 @@ Documentation available at https://docs.idmod.org/projects/emodpy-malaria/en/lat
 Frequently asked questions are answered in https://docs.idmod.org/projects/emodpy-malaria/en/latest/faq.html.
 # Malaria-species-sanitation-publication
 # Malaria-species-sanitation-publication
+# Malaria-species-sanitation-publication

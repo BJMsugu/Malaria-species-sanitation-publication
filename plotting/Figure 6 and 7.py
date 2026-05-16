@@ -152,9 +152,10 @@ TargDur_custom_order = ['Both species 120',
                         'Both species 180',
                         'An. funestus 180']
 
-# custom_palette2 = ['#A2B6CB', '#6B87A5', '#1F3B58', '#FFCEBD', '#F77448', '#842100']
 
-custom_palette2 = ['#466e50', '#C1CFC0', '#1F3B58', '#99acbf', '#823f2a', '#e0c7bf']
+custom_palette2 = ['#009E73', '#009E7380', '#0072B2', '#0072B280', '#f0781d', '#f0781d80']
+
+# custom_palette2 = ['#466e50', '#C1CFC0', '#1F3B58', '#99acbf', '#823f2a', '#e0c7bf']
 
 fig, axes = plt.subplots(nrows=len(outcome_var), ncols=len(start_days), figsize=(12, 9), sharex=True, sharey=True,
                              gridspec_kw={'hspace': 0.1, 'wspace': 0.05})
@@ -250,9 +251,9 @@ for j, out in enumerate(outcome_var):
 
         # --- Custom handles for duration (color) ---
         duration_handles = [
-            Line2D([0], [0], color='#5d8f69', linestyle='-', linewidth=3, label='4 months'),
-            Line2D([0], [0], color='#6B87A5', linestyle='-', linewidth=3, label='5 months'),
-            Line2D([0], [0], color='#a65e47', linestyle='-', linewidth=3, label='6 months')
+            Line2D([0], [0], color='#009E73', linestyle='-', linewidth=3, label='4 months'),
+            Line2D([0], [0], color='#0072B2', linestyle='-', linewidth=3, label='5 months'),
+            Line2D([0], [0], color='#f0781d', linestyle='-', linewidth=3, label='6 months')
         ]
 
         # --- Add legends to the top-left subplot ---
