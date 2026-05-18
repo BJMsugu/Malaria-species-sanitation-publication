@@ -12,6 +12,11 @@
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="ChangesViewManager">
+    <option name="groupingKeys">
+      <option value="directory" />
+    </option>
+  </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
@@ -399,7 +404,8 @@
     <MESSAGE value="ssmt analysis" />
     <MESSAGE value="SummaryReportAnalyzer" />
     <MESSAGE value="Fourth pipeline" />
-    <option name="LAST_COMMIT_MESSAGE" value="Fourth pipeline" />
+    <MESSAGE value="Fifth pipeline" />
+    <option name="LAST_COMMIT_MESSAGE" value="Fifth pipeline" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
